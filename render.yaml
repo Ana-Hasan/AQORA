@@ -28,7 +28,8 @@ services:
       - key: ML_SERVICE_URL
         sync: false
 
-  - type: static
+  - type: web
+    runtime: static
     name: aqora-client
     buildCommand: npm ci && npm run build --workspace client
     staticPublishPath: client/dist
