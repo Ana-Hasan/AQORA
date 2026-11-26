@@ -60,6 +60,8 @@ npm run dev
 
 The root command first frees ports 5173 (Vite), 3001 (Express), and 8000 (FastAPI), then starts all services together. Open <http://127.0.0.1:5173>. The dashboard polls the API and the ML readiness proxy every 15 seconds.
 
+For a hosted deployment guide (Render + MongoDB Atlas), see [DEPLOYMENT.md](DEPLOYMENT.md). Runtime model files, cleaned replay data, and generated reports are allowed by `.gitignore` because deployed inference and Model Insights need them; raw data and secrets remain ignored.
+
 To run services individually, use `npm run dev:client`, `npm run dev:server`, or `npm run dev:ml`. The ML command requires the Python dependencies above.
 
 ## Health routes

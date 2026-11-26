@@ -1,0 +1,927 @@
+[
+  {
+    "task": "regression",
+    "model": "Block 5 best",
+    "candidate": "XGBoost Regressor",
+    "validation_metric": "RMSE",
+    "validation_value": 32.86000220759363,
+    "validation_metrics": {
+      "n": 7090,
+      "MAE": 21.278731916720844,
+      "RMSE": 32.86000220759363,
+      "R2": 0.8817958615684058,
+      "MAPE_percent": 17.465375300788054,
+      "mape_nonzero_n": 7090,
+      "mape_zero_actual_n": 0
+    },
+    "test_metrics": null
+  },
+  {
+    "task": "regression",
+    "model": "Final selected",
+    "candidate": "3 train-only city clusters",
+    "validation_metric": "RMSE",
+    "validation_value": 31.6625931100384,
+    "validation_metrics": {
+      "n": 7090,
+      "MAE": 20.77268342366508,
+      "RMSE": 31.6625931100384,
+      "R2": 0.8902535539779757,
+      "MAPE_percent": 17.258658508656104,
+      "mape_nonzero_n": 7090,
+      "mape_zero_actual_n": 0
+    },
+    "test_metrics": {
+      "n": 4516,
+      "MAE": 19.053280612871223,
+      "RMSE": 29.477118254437375,
+      "R2": 0.8255818240319579,
+      "MAPE_percent": 21.016859765264098,
+      "mape_nonzero_n": 4516,
+      "mape_zero_actual_n": 0,
+      "conformal_80_interval_coverage": 0.8554030115146147
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Block 6 best",
+    "candidate": "Random Forest · balanced",
+    "validation_metric": "macro_F1",
+    "validation_value": 0.664862079464915,
+    "validation_metrics": {
+      "n": 7090,
+      "accuracy": 0.7018335684062059,
+      "macro_F1": 0.664862079464915,
+      "weighted_F1": 0.7039984358216618,
+      "per_class": {
+        "Good": {
+          "precision": 0.594488188976378,
+          "recall": 0.6801801801801802,
+          "f1": 0.634453781512605,
+          "support": 444
+        },
+        "Satisfactory": {
+          "precision": 0.7648155050316809,
+          "recall": 0.7820121951219512,
+          "f1": 0.7733182589033352,
+          "support": 2624
+        },
+        "Moderate": {
+          "precision": 0.7676252319109462,
+          "recall": 0.6459797033567526,
+          "f1": 0.7015684612123781,
+          "support": 2562
+        },
+        "Poor": {
+          "precision": 0.5,
+          "recall": 0.6727272727272727,
+          "f1": 0.5736434108527132,
+          "support": 770
+        },
+        "Very Poor": {
+          "precision": 0.6651376146788991,
+          "recall": 0.5846774193548387,
+          "f1": 0.6223175965665236,
+          "support": 496
+        },
+        "Severe": {
+          "precision": 0.5867158671586716,
+          "recall": 0.8195876288659794,
+          "f1": 0.6838709677419355,
+          "support": 194
+        }
+      },
+      "confusion_matrix": [
+        [
+          302,
+          131,
+          10,
+          0,
+          1,
+          0
+        ],
+        [
+          193,
+          2052,
+          364,
+          13,
+          2,
+          0
+        ],
+        [
+          13,
+          492,
+          1655,
+          386,
+          13,
+          3
+        ],
+        [
+          0,
+          6,
+          117,
+          518,
+          104,
+          25
+        ],
+        [
+          0,
+          2,
+          7,
+          113,
+          290,
+          84
+        ],
+        [
+          0,
+          0,
+          3,
+          6,
+          26,
+          159
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Good",
+        "Satisfactory",
+        "Moderate",
+        "Poor",
+        "Very Poor",
+        "Severe"
+      ],
+      "accuracy_within_one_bucket": 0.9853314527503526,
+      "quadratic_weighted_kappa": 0.8655990243603026
+    },
+    "test_metrics": null
+  },
+  {
+    "task": "classification",
+    "model": "Final selected",
+    "candidate": "simple averaging ensemble",
+    "validation_metric": "macro_F1",
+    "validation_value": 0.686208978697069,
+    "validation_metrics": {
+      "n": 7090,
+      "accuracy": 0.7296191819464034,
+      "macro_F1": 0.686208978697069,
+      "weighted_F1": 0.7299493384462947,
+      "per_class": {
+        "Good": {
+          "precision": 0.6502242152466368,
+          "recall": 0.6531531531531531,
+          "f1": 0.651685393258427,
+          "support": 444
+        },
+        "Satisfactory": {
+          "precision": 0.7686781609195402,
+          "recall": 0.8155487804878049,
+          "f1": 0.7914201183431953,
+          "support": 2624
+        },
+        "Moderate": {
+          "precision": 0.7854020979020979,
+          "recall": 0.7014051522248244,
+          "f1": 0.7410309278350515,
+          "support": 2562
+        },
+        "Poor": {
+          "precision": 0.5595505617977528,
+          "recall": 0.6467532467532467,
+          "f1": 0.6,
+          "support": 770
+        },
+        "Very Poor": {
+          "precision": 0.6689342403628118,
+          "recall": 0.594758064516129,
+          "f1": 0.6296691568836713,
+          "support": 496
+        },
+        "Severe": {
+          "precision": 0.6348547717842323,
+          "recall": 0.788659793814433,
+          "f1": 0.7034482758620689,
+          "support": 194
+        }
+      },
+      "confusion_matrix": [
+        [
+          290,
+          145,
+          8,
+          0,
+          1,
+          0
+        ],
+        [
+          152,
+          2140,
+          327,
+          4,
+          1,
+          0
+        ],
+        [
+          4,
+          493,
+          1797,
+          257,
+          9,
+          2
+        ],
+        [
+          0,
+          5,
+          149,
+          498,
+          103,
+          15
+        ],
+        [
+          0,
+          1,
+          4,
+          125,
+          295,
+          71
+        ],
+        [
+          0,
+          0,
+          3,
+          6,
+          32,
+          153
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Good",
+        "Satisfactory",
+        "Moderate",
+        "Poor",
+        "Very Poor",
+        "Severe"
+      ],
+      "accuracy_within_one_bucket": 0.991114245416079,
+      "quadratic_weighted_kappa": 0.8797333442038485
+    },
+    "test_metrics": {
+      "n": 4516,
+      "accuracy": 0.7767936226749336,
+      "macro_F1": 0.692791545149286,
+      "weighted_F1": 0.7774020060023559,
+      "per_class": {
+        "Good": {
+          "precision": 0.7733333333333333,
+          "recall": 0.7490774907749077,
+          "f1": 0.761012183692596,
+          "support": 542
+        },
+        "Satisfactory": {
+          "precision": 0.8071428571428572,
+          "recall": 0.8470764617691154,
+          "f1": 0.8266276517922458,
+          "support": 2001
+        },
+        "Moderate": {
+          "precision": 0.8133140376266281,
+          "recall": 0.7370491803278688,
+          "f1": 0.7733058135534916,
+          "support": 1525
+        },
+        "Poor": {
+          "precision": 0.5166163141993958,
+          "recall": 0.59375,
+          "f1": 0.5525040387722132,
+          "support": 288
+        },
+        "Very Poor": {
+          "precision": 0.6346153846153846,
+          "recall": 0.7279411764705882,
+          "f1": 0.678082191780822,
+          "support": 136
+        },
+        "Severe": {
+          "precision": 0.5909090909090909,
+          "recall": 0.5416666666666666,
+          "f1": 0.5652173913043478,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          406,
+          133,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          117,
+          1695,
+          187,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          270,
+          1124,
+          123,
+          5,
+          2
+        ],
+        [
+          1,
+          1,
+          65,
+          171,
+          47,
+          3
+        ],
+        [
+          0,
+          0,
+          3,
+          30,
+          99,
+          4
+        ],
+        [
+          0,
+          1,
+          0,
+          5,
+          5,
+          13
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Good",
+        "Satisfactory",
+        "Moderate",
+        "Poor",
+        "Very Poor",
+        "Severe"
+      ],
+      "accuracy_within_one_bucket": 0.9940212577502214,
+      "quadratic_weighted_kappa": 0.8590588092243275
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Baseline · persistence",
+    "candidate": "persistence",
+    "period": "validation",
+    "validation_metric": "RMSE",
+    "validation_value": 51.79328104580219,
+    "validation_metrics": {
+      "n": 7063,
+      "MAE": 25.771202038793714,
+      "RMSE": 51.79328104580219,
+      "R2": 0.706862091654737,
+      "MAPE_percent": 18.26798803084199,
+      "mape_nonzero_n": 7063,
+      "mape_zero_actual_n": 0
+    },
+    "test_metrics": null
+  },
+  {
+    "task": "regression",
+    "model": "Baseline · 7-day rolling mean",
+    "candidate": "7-day rolling mean",
+    "period": "validation",
+    "validation_metric": "RMSE",
+    "validation_value": 60.09910882045953,
+    "validation_metrics": {
+      "n": 6908,
+      "MAE": 34.222061378112336,
+      "RMSE": 60.09910882045953,
+      "R2": 0.6064010878566437,
+      "MAPE_percent": 25.1698868561174,
+      "mape_nonzero_n": 6908,
+      "mape_zero_actual_n": 0
+    },
+    "test_metrics": null
+  },
+  {
+    "task": "regression",
+    "model": "Baseline · global mean",
+    "candidate": "global mean",
+    "period": "validation",
+    "validation_metric": "RMSE",
+    "validation_value": 100.1536230998653,
+    "validation_metrics": {
+      "n": 7090,
+      "MAE": 85.72295325874667,
+      "RMSE": 100.1536230998653,
+      "R2": -0.09807204346259857,
+      "MAPE_percent": 89.80266126338383,
+      "mape_nonzero_n": 7090,
+      "mape_zero_actual_n": 0
+    },
+    "test_metrics": null
+  },
+  {
+    "task": "classification",
+    "model": "Baseline · majority class",
+    "candidate": "majority class",
+    "period": "validation",
+    "validation_metric": "macro_F1",
+    "validation_value": 0.08847907169498549,
+    "validation_metrics": {
+      "n": 7090,
+      "accuracy": 0.3613540197461213,
+      "macro_F1": 0.08847907169498549,
+      "weighted_F1": 0.19183360932232962,
+      "per_class": {
+        "Good": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 444
+        },
+        "Satisfactory": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2624
+        },
+        "Moderate": {
+          "precision": 0.3613540197461213,
+          "recall": 1.0,
+          "f1": 0.530874430169913,
+          "support": 2562
+        },
+        "Poor": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 770
+        },
+        "Very Poor": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 496
+        },
+        "Severe": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 194
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          444,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2624,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2562,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          770,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          496,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          194,
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Good",
+        "Satisfactory",
+        "Moderate",
+        "Poor",
+        "Very Poor",
+        "Severe"
+      ],
+      "accuracy_within_one_bucket": 0.8400564174894217,
+      "quadratic_weighted_kappa": 0.0
+    },
+    "test_metrics": null
+  },
+  {
+    "task": "classification",
+    "model": "Baseline · persistence",
+    "candidate": "persistence",
+    "period": "validation",
+    "validation_metric": "macro_F1",
+    "validation_value": 0.6589129549503943,
+    "validation_metrics": {
+      "n": 6993,
+      "accuracy": 0.713999713999714,
+      "macro_F1": 0.6589129549503943,
+      "weighted_F1": 0.7139652789758671,
+      "per_class": {
+        "Good": {
+          "precision": 0.6506849315068494,
+          "recall": 0.6477272727272727,
+          "f1": 0.6492027334851936,
+          "support": 440
+        },
+        "Satisfactory": {
+          "precision": 0.7807118254879449,
+          "recall": 0.781010719754977,
+          "f1": 0.7808612440191387,
+          "support": 2612
+        },
+        "Moderate": {
+          "precision": 0.735133020344288,
+          "recall": 0.7365738925911407,
+          "f1": 0.7358527511259056,
+          "support": 2551
+        },
+        "Poor": {
+          "precision": 0.5223097112860893,
+          "recall": 0.5236842105263158,
+          "f1": 0.5229960578186597,
+          "support": 760
+        },
+        "Very Poor": {
+          "precision": 0.6186440677966102,
+          "recall": 0.6121593291404612,
+          "f1": 0.6153846153846154,
+          "support": 477
+        },
+        "Severe": {
+          "precision": 0.6513157894736842,
+          "recall": 0.6470588235294118,
+          "f1": 0.6491803278688525,
+          "support": 153
+        }
+      },
+      "confusion_matrix": [
+        [
+          285,
+          145,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          143,
+          2040,
+          418,
+          10,
+          1,
+          0
+        ],
+        [
+          8,
+          425,
+          1879,
+          219,
+          17,
+          3
+        ],
+        [
+          1,
+          3,
+          233,
+          398,
+          116,
+          9
+        ],
+        [
+          1,
+          0,
+          12,
+          131,
+          292,
+          41
+        ],
+        [
+          0,
+          0,
+          4,
+          4,
+          46,
+          99
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Good",
+        "Satisfactory",
+        "Moderate",
+        "Poor",
+        "Very Poor",
+        "Severe"
+      ],
+      "accuracy_within_one_bucket": 0.9881309881309881,
+      "quadratic_weighted_kappa": 0.8585224862353871
+    },
+    "test_metrics": null
+  },
+  {
+    "task": "regression",
+    "model": "Baseline · persistence",
+    "candidate": "persistence",
+    "period": "test",
+    "validation_metric": null,
+    "validation_value": null,
+    "test_metrics": {
+      "n": 4498,
+      "MAE": 18.26945309026234,
+      "RMSE": 37.17437548869726,
+      "R2": 0.7224894769382574,
+      "MAPE_percent": 15.526548505022376,
+      "mape_nonzero_n": 4498,
+      "mape_zero_actual_n": 0
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Baseline · 7-day rolling mean",
+    "candidate": "7-day rolling mean",
+    "period": "test",
+    "validation_metric": null,
+    "validation_value": null,
+    "test_metrics": {
+      "n": 4394,
+      "MAE": 23.728330840756875,
+      "RMSE": 41.32793326391001,
+      "R2": 0.6571465374261218,
+      "MAPE_percent": 22.175608946187022,
+      "mape_nonzero_n": 4394,
+      "mape_zero_actual_n": 0
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Baseline · global mean",
+    "candidate": "global mean",
+    "period": "test",
+    "validation_metric": null,
+    "validation_value": null,
+    "test_metrics": {
+      "n": 4516,
+      "MAE": 84.13642022967035,
+      "RMSE": 93.72598716351838,
+      "R2": -0.7633630636297863,
+      "MAPE_percent": 124.19837705589065,
+      "mape_nonzero_n": 4516,
+      "mape_zero_actual_n": 0
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Baseline · majority class",
+    "candidate": "majority class",
+    "period": "test",
+    "validation_metric": null,
+    "validation_value": null,
+    "test_metrics": {
+      "n": 4516,
+      "accuracy": 0.33768821966341894,
+      "macro_F1": 0.08414721624455113,
+      "weighted_F1": 0.17049314185953118,
+      "per_class": {
+        "Good": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 542
+        },
+        "Satisfactory": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2001
+        },
+        "Moderate": {
+          "precision": 0.33768821966341894,
+          "recall": 1.0,
+          "f1": 0.5048832974673068,
+          "support": 1525
+        },
+        "Poor": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 288
+        },
+        "Very Poor": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 136
+        },
+        "Severe": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          542,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2001,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1525,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          288,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          136,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          24,
+          0,
+          0,
+          0
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Good",
+        "Satisfactory",
+        "Moderate",
+        "Poor",
+        "Very Poor",
+        "Severe"
+      ],
+      "accuracy_within_one_bucket": 0.8445527015057573,
+      "quadratic_weighted_kappa": 0.0
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Baseline · persistence",
+    "candidate": "persistence",
+    "period": "test",
+    "validation_metric": null,
+    "validation_value": null,
+    "test_metrics": {
+      "n": 4488,
+      "accuracy": 0.7778520499108734,
+      "macro_F1": 0.6907961439971698,
+      "weighted_F1": 0.7781092423826684,
+      "per_class": {
+        "Good": {
+          "precision": 0.7838345864661654,
+          "recall": 0.7736549165120594,
+          "f1": 0.7787114845938375,
+          "support": 539
+        },
+        "Satisfactory": {
+          "precision": 0.829979879275654,
+          "recall": 0.8262393590385578,
+          "f1": 0.8281053952321205,
+          "support": 1997
+        },
+        "Moderate": {
+          "precision": 0.7766097240473062,
+          "recall": 0.7796833773087071,
+          "f1": 0.7781435154707044,
+          "support": 1516
+        },
+        "Poor": {
+          "precision": 0.49477351916376305,
+          "recall": 0.5,
+          "f1": 0.4973730297723292,
+          "support": 284
+        },
+        "Very Poor": {
+          "precision": 0.6376811594202898,
+          "recall": 0.6567164179104478,
+          "f1": 0.6470588235294118,
+          "support": 134
+        },
+        "Severe": {
+          "precision": 0.5714285714285714,
+          "recall": 0.6666666666666666,
+          "f1": 0.6153846153846154,
+          "support": 18
+        }
+      },
+      "confusion_matrix": [
+        [
+          417,
+          120,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          114,
+          1650,
+          230,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          214,
+          1182,
+          108,
+          9,
+          2
+        ],
+        [
+          0,
+          3,
+          102,
+          142,
+          36,
+          1
+        ],
+        [
+          0,
+          0,
+          6,
+          34,
+          88,
+          6
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          5,
+          12
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Good",
+        "Satisfactory",
+        "Moderate",
+        "Poor",
+        "Very Poor",
+        "Severe"
+      ],
+      "accuracy_within_one_bucket": 0.9937611408199644,
+      "quadratic_weighted_kappa": 0.8550543965015335
+    }
+  }
+]

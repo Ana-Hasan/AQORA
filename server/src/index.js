@@ -468,7 +468,7 @@ app.use((error, _request, response, next) => {
 });
 
 const port = Number(process.env.PORT || 3001);
-const server = app.listen(port, '127.0.0.1', () => console.log(`AQORA API listening at http://127.0.0.1:${port}`));
+const server = app.listen(port, '0.0.0.0', () => console.log(`AQORA API listening on port ${port}`));
 server.requestTimeout = Number(process.env.REQUEST_TIMEOUT_MS || 20_000);
 
 const mongoUri = process.env.MONGODB_URI;

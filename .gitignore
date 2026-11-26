@@ -12,10 +12,7 @@ ml/data/raw/*
 !ml/data/raw/.gitkeep
 ml/data/processed/*
 !ml/data/processed/.gitkeep
+!ml/data/processed/clean.csv
 ml/models/*
 !ml/models/.gitkeep
-ml/reports/*
-!ml/reports/.gitkeep
-!ml/reports/eda/
-ml/reports/eda/*
-!ml/reports/eda/.gitkeep
+!ml/models/**

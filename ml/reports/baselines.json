@@ -1,0 +1,1080 @@
+{
+  "protocol": {
+    "note": "The 2020 test set includes the COVID-19 lockdown period; test metrics are also broken out for Jan-Feb 2020 and Apr-May 2020 to show distribution shift.",
+    "covid_lockdown_period_in_test": true,
+    "split_unit": "all cities together by target date; no row shuffling",
+    "split_summary": {
+      "config": {
+        "train_start": "2015-01-01",
+        "train_end": "2018-12-31",
+        "validation_start": "2019-01-01",
+        "validation_end": "2019-12-31",
+        "test_start": "2020-01-01",
+        "test_end": "2020-12-31",
+        "date_basis": "target_date"
+      },
+      "date_assignment": "target_date = feature Date + 1 day",
+      "train": {
+        "row_count": 13558,
+        "target_date_start": "2015-01-02",
+        "target_date_end": "2018-12-31",
+        "class_balance": {
+          "Good": 445,
+          "Satisfactory": 3880,
+          "Moderate": 5034,
+          "Poor": 1812,
+          "Very Poor": 1776,
+          "Severe": 611
+        }
+      },
+      "validation": {
+        "row_count": 7090,
+        "target_date_start": "2019-01-01",
+        "target_date_end": "2019-12-31",
+        "class_balance": {
+          "Good": 444,
+          "Satisfactory": 2624,
+          "Moderate": 2562,
+          "Poor": 770,
+          "Very Poor": 496,
+          "Severe": 194
+        }
+      },
+      "test": {
+        "row_count": 4516,
+        "target_date_start": "2020-01-01",
+        "target_date_end": "2020-07-01",
+        "class_balance": {
+          "Good": 542,
+          "Satisfactory": 2001,
+          "Moderate": 1525,
+          "Poor": 288,
+          "Very Poor": 136,
+          "Severe": 24
+        }
+      }
+    },
+    "training_only_time_series_cv": {
+      "method": "sklearn.model_selection.TimeSeriesSplit on unique training target dates",
+      "expanding_window": true,
+      "n_splits": 5,
+      "folds": [
+        {
+          "fold": 1,
+          "train_row_count": 1084,
+          "validation_row_count": 1521,
+          "train_target_date_start": "2015-01-02",
+          "train_target_date_end": "2015-09-03",
+          "validation_target_date_start": "2015-09-04",
+          "validation_target_date_end": "2016-05-03"
+        },
+        {
+          "fold": 2,
+          "train_row_count": 2605,
+          "validation_row_count": 1884,
+          "train_target_date_start": "2015-01-02",
+          "train_target_date_end": "2016-05-03",
+          "validation_target_date_start": "2016-05-04",
+          "validation_target_date_end": "2017-01-01"
+        },
+        {
+          "fold": 3,
+          "train_row_count": 4489,
+          "validation_row_count": 2040,
+          "train_target_date_start": "2015-01-02",
+          "train_target_date_end": "2017-01-01",
+          "validation_target_date_start": "2017-01-02",
+          "validation_target_date_end": "2017-09-01"
+        },
+        {
+          "fold": 4,
+          "train_row_count": 6529,
+          "validation_row_count": 3031,
+          "train_target_date_start": "2015-01-02",
+          "train_target_date_end": "2017-09-01",
+          "validation_target_date_start": "2017-09-02",
+          "validation_target_date_end": "2018-05-02"
+        },
+        {
+          "fold": 5,
+          "train_row_count": 9560,
+          "validation_row_count": 3998,
+          "train_target_date_start": "2015-01-02",
+          "train_target_date_end": "2018-05-02",
+          "validation_target_date_start": "2018-05-03",
+          "validation_target_date_end": "2018-12-31"
+        }
+      ]
+    },
+    "fit_on_train_only": {
+      "global_AQI_mean": 172.58223926832866,
+      "majority_AQI_Bucket": "Moderate"
+    }
+  },
+  "baseline_results": {
+    "validation": {
+      "regression": {
+        "persistence": {
+          "n": 7063,
+          "MAE": 25.771202038793714,
+          "RMSE": 51.79328104580219,
+          "R2": 0.706862091654737,
+          "MAPE_percent": 18.26798803084199,
+          "mape_nonzero_n": 7063,
+          "mape_zero_actual_n": 0
+        },
+        "7-day rolling mean": {
+          "n": 6908,
+          "MAE": 34.222061378112336,
+          "RMSE": 60.09910882045953,
+          "R2": 0.6064010878566437,
+          "MAPE_percent": 25.1698868561174,
+          "mape_nonzero_n": 6908,
+          "mape_zero_actual_n": 0
+        },
+        "global mean": {
+          "n": 7090,
+          "MAE": 85.72295325874667,
+          "RMSE": 100.1536230998653,
+          "R2": -0.09807204346259857,
+          "MAPE_percent": 89.80266126338383,
+          "mape_nonzero_n": 7090,
+          "mape_zero_actual_n": 0
+        }
+      },
+      "classification": {
+        "majority class": {
+          "n": 7090,
+          "accuracy": 0.3613540197461213,
+          "macro_F1": 0.08847907169498549,
+          "weighted_F1": 0.19183360932232962,
+          "per_class": {
+            "Good": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 444
+            },
+            "Satisfactory": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2624
+            },
+            "Moderate": {
+              "precision": 0.3613540197461213,
+              "recall": 1.0,
+              "f1": 0.530874430169913,
+              "support": 2562
+            },
+            "Poor": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 770
+            },
+            "Very Poor": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 496
+            },
+            "Severe": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 194
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              444,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2624,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2562,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              770,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              496,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              194,
+              0,
+              0,
+              0
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Good",
+            "Satisfactory",
+            "Moderate",
+            "Poor",
+            "Very Poor",
+            "Severe"
+          ],
+          "accuracy_within_one_bucket": 0.8400564174894217,
+          "quadratic_weighted_kappa": 0.0
+        },
+        "persistence": {
+          "n": 6993,
+          "accuracy": 0.713999713999714,
+          "macro_F1": 0.6589129549503943,
+          "weighted_F1": 0.7139652789758671,
+          "per_class": {
+            "Good": {
+              "precision": 0.6506849315068494,
+              "recall": 0.6477272727272727,
+              "f1": 0.6492027334851936,
+              "support": 440
+            },
+            "Satisfactory": {
+              "precision": 0.7807118254879449,
+              "recall": 0.781010719754977,
+              "f1": 0.7808612440191387,
+              "support": 2612
+            },
+            "Moderate": {
+              "precision": 0.735133020344288,
+              "recall": 0.7365738925911407,
+              "f1": 0.7358527511259056,
+              "support": 2551
+            },
+            "Poor": {
+              "precision": 0.5223097112860893,
+              "recall": 0.5236842105263158,
+              "f1": 0.5229960578186597,
+              "support": 760
+            },
+            "Very Poor": {
+              "precision": 0.6186440677966102,
+              "recall": 0.6121593291404612,
+              "f1": 0.6153846153846154,
+              "support": 477
+            },
+            "Severe": {
+              "precision": 0.6513157894736842,
+              "recall": 0.6470588235294118,
+              "f1": 0.6491803278688525,
+              "support": 153
+            }
+          },
+          "confusion_matrix": [
+            [
+              285,
+              145,
+              10,
+              0,
+              0,
+              0
+            ],
+            [
+              143,
+              2040,
+              418,
+              10,
+              1,
+              0
+            ],
+            [
+              8,
+              425,
+              1879,
+              219,
+              17,
+              3
+            ],
+            [
+              1,
+              3,
+              233,
+              398,
+              116,
+              9
+            ],
+            [
+              1,
+              0,
+              12,
+              131,
+              292,
+              41
+            ],
+            [
+              0,
+              0,
+              4,
+              4,
+              46,
+              99
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Good",
+            "Satisfactory",
+            "Moderate",
+            "Poor",
+            "Very Poor",
+            "Severe"
+          ],
+          "accuracy_within_one_bucket": 0.9881309881309881,
+          "quadratic_weighted_kappa": 0.8585224862353871
+        }
+      }
+    },
+    "test": {
+      "regression": {
+        "persistence": {
+          "n": 4498,
+          "MAE": 18.26945309026234,
+          "RMSE": 37.17437548869726,
+          "R2": 0.7224894769382574,
+          "MAPE_percent": 15.526548505022376,
+          "mape_nonzero_n": 4498,
+          "mape_zero_actual_n": 0
+        },
+        "7-day rolling mean": {
+          "n": 4394,
+          "MAE": 23.728330840756875,
+          "RMSE": 41.32793326391001,
+          "R2": 0.6571465374261218,
+          "MAPE_percent": 22.175608946187022,
+          "mape_nonzero_n": 4394,
+          "mape_zero_actual_n": 0
+        },
+        "global mean": {
+          "n": 4516,
+          "MAE": 84.13642022967035,
+          "RMSE": 93.72598716351838,
+          "R2": -0.7633630636297863,
+          "MAPE_percent": 124.19837705589065,
+          "mape_nonzero_n": 4516,
+          "mape_zero_actual_n": 0
+        }
+      },
+      "classification": {
+        "majority class": {
+          "n": 4516,
+          "accuracy": 0.33768821966341894,
+          "macro_F1": 0.08414721624455113,
+          "weighted_F1": 0.17049314185953118,
+          "per_class": {
+            "Good": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 542
+            },
+            "Satisfactory": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2001
+            },
+            "Moderate": {
+              "precision": 0.33768821966341894,
+              "recall": 1.0,
+              "f1": 0.5048832974673068,
+              "support": 1525
+            },
+            "Poor": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 288
+            },
+            "Very Poor": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 136
+            },
+            "Severe": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 24
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              542,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2001,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1525,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              288,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              136,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              24,
+              0,
+              0,
+              0
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Good",
+            "Satisfactory",
+            "Moderate",
+            "Poor",
+            "Very Poor",
+            "Severe"
+          ],
+          "accuracy_within_one_bucket": 0.8445527015057573,
+          "quadratic_weighted_kappa": 0.0
+        },
+        "persistence": {
+          "n": 4488,
+          "accuracy": 0.7778520499108734,
+          "macro_F1": 0.6907961439971698,
+          "weighted_F1": 0.7781092423826684,
+          "per_class": {
+            "Good": {
+              "precision": 0.7838345864661654,
+              "recall": 0.7736549165120594,
+              "f1": 0.7787114845938375,
+              "support": 539
+            },
+            "Satisfactory": {
+              "precision": 0.829979879275654,
+              "recall": 0.8262393590385578,
+              "f1": 0.8281053952321205,
+              "support": 1997
+            },
+            "Moderate": {
+              "precision": 0.7766097240473062,
+              "recall": 0.7796833773087071,
+              "f1": 0.7781435154707044,
+              "support": 1516
+            },
+            "Poor": {
+              "precision": 0.49477351916376305,
+              "recall": 0.5,
+              "f1": 0.4973730297723292,
+              "support": 284
+            },
+            "Very Poor": {
+              "precision": 0.6376811594202898,
+              "recall": 0.6567164179104478,
+              "f1": 0.6470588235294118,
+              "support": 134
+            },
+            "Severe": {
+              "precision": 0.5714285714285714,
+              "recall": 0.6666666666666666,
+              "f1": 0.6153846153846154,
+              "support": 18
+            }
+          },
+          "confusion_matrix": [
+            [
+              417,
+              120,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              114,
+              1650,
+              230,
+              3,
+              0,
+              0
+            ],
+            [
+              1,
+              214,
+              1182,
+              108,
+              9,
+              2
+            ],
+            [
+              0,
+              3,
+              102,
+              142,
+              36,
+              1
+            ],
+            [
+              0,
+              0,
+              6,
+              34,
+              88,
+              6
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              5,
+              12
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Good",
+            "Satisfactory",
+            "Moderate",
+            "Poor",
+            "Very Poor",
+            "Severe"
+          ],
+          "accuracy_within_one_bucket": 0.9937611408199644,
+          "quadratic_weighted_kappa": 0.8550543965015335
+        }
+      }
+    },
+    "test Jan-Feb 2020": {
+      "regression": {
+        "persistence": {
+          "n": 1422,
+          "MAE": 29.109001406469762,
+          "RMSE": 53.141407038706134,
+          "R2": 0.6471166521455605,
+          "MAPE_percent": 18.32164248226787,
+          "mape_nonzero_n": 1422,
+          "mape_zero_actual_n": 0
+        },
+        "7-day rolling mean": {
+          "n": 1394,
+          "MAE": 36.87671654027464,
+          "RMSE": 55.961145418084214,
+          "R2": 0.6072399449752262,
+          "MAPE_percent": 26.136651094874875,
+          "mape_nonzero_n": 1394,
+          "mape_zero_actual_n": 0
+        },
+        "global mean": {
+          "n": 1427,
+          "MAE": 76.63598495001825,
+          "RMSE": 90.81316505529506,
+          "R2": -0.029600298181028828,
+          "MAPE_percent": 65.27767794684262,
+          "mape_nonzero_n": 1427,
+          "mape_zero_actual_n": 0
+        }
+      },
+      "classification": {
+        "majority class": {
+          "n": 1427,
+          "accuracy": 0.409250175192712,
+          "macro_F1": 0.0968009282280789,
+          "weighted_F1": 0.23769478101695057,
+          "per_class": {
+            "Good": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17
+            },
+            "Satisfactory": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 458
+            },
+            "Moderate": {
+              "precision": 0.409250175192712,
+              "recall": 1.0,
+              "f1": 0.5808055693684734,
+              "support": 584
+            },
+            "Poor": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 219
+            },
+            "Very Poor": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 129
+            },
+            "Severe": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 20
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              17,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              458,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              584,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              219,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              129,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              20,
+              0,
+              0,
+              0
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Good",
+            "Satisfactory",
+            "Moderate",
+            "Poor",
+            "Very Poor",
+            "Severe"
+          ],
+          "accuracy_within_one_bucket": 0.8836720392431675,
+          "quadratic_weighted_kappa": 0.0
+        },
+        "persistence": {
+          "n": 1414,
+          "accuracy": 0.7121640735502122,
+          "macro_F1": 0.6264337975501645,
+          "weighted_F1": 0.7125854033452045,
+          "per_class": {
+            "Good": {
+              "precision": 0.35294117647058826,
+              "recall": 0.375,
+              "f1": 0.36363636363636365,
+              "support": 16
+            },
+            "Satisfactory": {
+              "precision": 0.7960526315789473,
+              "recall": 0.7925764192139738,
+              "f1": 0.7943107221006565,
+              "support": 458
+            },
+            "Moderate": {
+              "precision": 0.7391304347826086,
+              "recall": 0.7302405498281787,
+              "f1": 0.7346585998271391,
+              "support": 582
+            },
+            "Poor": {
+              "precision": 0.5391705069124424,
+              "recall": 0.5416666666666666,
+              "f1": 0.5404157043879908,
+              "support": 216
+            },
+            "Very Poor": {
+              "precision": 0.648854961832061,
+              "recall": 0.6692913385826772,
+              "f1": 0.6589147286821705,
+              "support": 127
+            },
+            "Severe": {
+              "precision": 0.6111111111111112,
+              "recall": 0.7333333333333333,
+              "f1": 0.6666666666666666,
+              "support": 15
+            }
+          },
+          "confusion_matrix": [
+            [
+              6,
+              9,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              11,
+              363,
+              81,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              82,
+              425,
+              67,
+              7,
+              1
+            ],
+            [
+              0,
+              2,
+              62,
+              117,
+              35,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              30,
+              85,
+              6
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              4,
+              11
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Good",
+            "Satisfactory",
+            "Moderate",
+            "Poor",
+            "Very Poor",
+            "Severe"
+          ],
+          "accuracy_within_one_bucket": 0.9858557284299858,
+          "quadratic_weighted_kappa": 0.8318177625932311
+        }
+      }
+    },
+    "test Apr-May 2020": {
+      "regression": {
+        "persistence": {
+          "n": 1532,
+          "MAE": 11.274151436031332,
+          "RMSE": 18.481661223130878,
+          "R2": 0.7939444100554613,
+          "MAPE_percent": 12.792930744606808,
+          "mape_nonzero_n": 1532,
+          "mape_zero_actual_n": 0
+        },
+        "7-day rolling mean": {
+          "n": 1497,
+          "MAE": 14.350510544899322,
+          "RMSE": 21.979123686848798,
+          "R2": 0.7084065574330363,
+          "MAPE_percent": 17.80871935030493,
+          "mape_nonzero_n": 1497,
+          "mape_zero_actual_n": 0
+        },
+        "global mean": {
+          "n": 1538,
+          "MAE": 87.70259364429774,
+          "RMSE": 94.73864052278424,
+          "R2": -4.420342622288718,
+          "MAPE_percent": 152.9798030508052,
+          "mape_nonzero_n": 1538,
+          "mape_zero_actual_n": 0
+        }
+      },
+      "classification": {
+        "majority class": {
+          "n": 1538,
+          "accuracy": 0.3140442132639792,
+          "macro_F1": 0.07966353290450272,
+          "weighted_F1": 0.15010722910094207,
+          "per_class": {
+            "Good": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 251
+            },
+            "Satisfactory": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 780
+            },
+            "Moderate": {
+              "precision": 0.3140442132639792,
+              "recall": 1.0,
+              "f1": 0.47798119742701634,
+              "support": 483
+            },
+            "Poor": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 22
+            },
+            "Very Poor": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2
+            },
+            "Severe": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              251,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              780,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              483,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              22,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Good",
+            "Satisfactory",
+            "Moderate",
+            "Poor",
+            "Very Poor",
+            "Severe"
+          ],
+          "accuracy_within_one_bucket": 0.8355006501950585,
+          "quadratic_weighted_kappa": 0.0
+        },
+        "persistence": {
+          "n": 1532,
+          "accuracy": 0.8218015665796344,
+          "macro_F1": 0.5369001699098751,
+          "weighted_F1": 0.8219022705020492,
+          "per_class": {
+            "Good": {
+              "precision": 0.7795918367346939,
+              "recall": 0.7670682730923695,
+              "f1": 0.7732793522267206,
+              "support": 249
+            },
+            "Satisfactory": {
+              "precision": 0.8444730077120822,
+              "recall": 0.8455598455598455,
+              "f1": 0.845016077170418,
+              "support": 777
+            },
+            "Moderate": {
+              "precision": 0.8347107438016529,
+              "recall": 0.8381742738589212,
+              "f1": 0.8364389233954451,
+              "support": 482
+            },
+            "Poor": {
+              "precision": 0.2608695652173913,
+              "recall": 0.2727272727272727,
+              "f1": 0.26666666666666666,
+              "support": 22
+            },
+            "Very Poor": {
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5,
+              "support": 2
+            },
+            "Severe": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "confusion_matrix": [
+            [
+              191,
+              58,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              54,
+              657,
+              66,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              62,
+              404,
+              16,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              14,
+              6,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Good",
+            "Satisfactory",
+            "Moderate",
+            "Poor",
+            "Very Poor",
+            "Severe"
+          ],
+          "accuracy_within_one_bucket": 0.9993472584856397,
+          "quadratic_weighted_kappa": 0.8240345312340038
+        }
+      }
+    }
+  }
+}

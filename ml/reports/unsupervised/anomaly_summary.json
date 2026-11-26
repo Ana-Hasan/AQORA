@@ -1,0 +1,2096 @@
+{
+  "method": "Per-city Isolation Forest on median-imputed, per-city standardized pollutant features",
+  "contamination": 0.01,
+  "cities_analyzed": 26,
+  "flagged_days": 299,
+  "plot_cities": [
+    "Ahmedabad",
+    "Bengaluru",
+    "Chennai"
+  ],
+  "top_anomalies_by_city": {
+    "Ahmedabad": [
+      {
+        "City": "Ahmedabad",
+        "Date": "2018-02-24",
+        "AQI": 1526.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.08629518894577537,
+        "near_diwali_window": false,
+        "diwali_distance_days": 128
+      },
+      {
+        "City": "Ahmedabad",
+        "Date": "2018-02-23",
+        "AQI": 1526.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.08629518894577537,
+        "near_diwali_window": false,
+        "diwali_distance_days": 127
+      },
+      {
+        "City": "Ahmedabad",
+        "Date": "2019-10-13",
+        "AQI": 1595.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.07201275721101807,
+        "near_diwali_window": false,
+        "diwali_distance_days": 14
+      },
+      {
+        "City": "Ahmedabad",
+        "Date": "2017-11-14",
+        "AQI": 1747.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.07137836878563042,
+        "near_diwali_window": false,
+        "diwali_distance_days": 26
+      },
+      {
+        "City": "Ahmedabad",
+        "Date": "2015-10-26",
+        "AQI": 971.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.04699238535740169,
+        "near_diwali_window": false,
+        "diwali_distance_days": 16
+      },
+      {
+        "City": "Ahmedabad",
+        "Date": "2015-02-23",
+        "AQI": 1247.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.04397838325846404,
+        "near_diwali_window": false,
+        "diwali_distance_days": 261
+      },
+      {
+        "City": "Ahmedabad",
+        "Date": "2018-02-19",
+        "AQI": 2049.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.04006472168087416,
+        "near_diwali_window": false,
+        "diwali_distance_days": 123
+      },
+      {
+        "City": "Ahmedabad",
+        "Date": "2018-01-21",
+        "AQI": 595.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.034685555328272444,
+        "near_diwali_window": false,
+        "diwali_distance_days": 94
+      },
+      {
+        "City": "Ahmedabad",
+        "Date": "2018-01-25",
+        "AQI": 1355.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.02037912419475829,
+        "near_diwali_window": false,
+        "diwali_distance_days": 98
+      },
+      {
+        "City": "Ahmedabad",
+        "Date": "2015-11-02",
+        "AQI": 143.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.014958732299538924,
+        "near_diwali_window": false,
+        "diwali_distance_days": 9
+      }
+    ],
+    "Aizawl": [
+      {
+        "City": "Aizawl",
+        "Date": "2020-03-21",
+        "AQI": 70.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.016056349334598097,
+        "near_diwali_window": false,
+        "diwali_distance_days": 146
+      },
+      {
+        "City": "Aizawl",
+        "Date": "2020-06-05",
+        "AQI": 31.0,
+        "AQI_Bucket": "Good",
+        "anomaly": true,
+        "anomaly_score": 0.0018246279998458403,
+        "near_diwali_window": false,
+        "diwali_distance_days": 162
+      }
+    ],
+    "Amaravati": [
+      {
+        "City": "Amaravati",
+        "Date": "2019-01-03",
+        "AQI": 304.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.08918292176664222,
+        "near_diwali_window": false,
+        "diwali_distance_days": 57
+      },
+      {
+        "City": "Amaravati",
+        "Date": "2018-05-28",
+        "AQI": 103.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.0684142248873224,
+        "near_diwali_window": false,
+        "diwali_distance_days": 163
+      },
+      {
+        "City": "Amaravati",
+        "Date": "2019-01-08",
+        "AQI": 298.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.06367254458755478,
+        "near_diwali_window": false,
+        "diwali_distance_days": 62
+      },
+      {
+        "City": "Amaravati",
+        "Date": "2018-05-30",
+        "AQI": 168.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.05664547583884594,
+        "near_diwali_window": false,
+        "diwali_distance_days": 161
+      },
+      {
+        "City": "Amaravati",
+        "Date": "2018-05-31",
+        "AQI": 150.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.04899762446325573,
+        "near_diwali_window": false,
+        "diwali_distance_days": 160
+      },
+      {
+        "City": "Amaravati",
+        "Date": "2018-05-29",
+        "AQI": 134.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.041653126249672656,
+        "near_diwali_window": false,
+        "diwali_distance_days": 162
+      },
+      {
+        "City": "Amaravati",
+        "Date": "2019-01-09",
+        "AQI": 274.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.03138929829981196,
+        "near_diwali_window": false,
+        "diwali_distance_days": 63
+      },
+      {
+        "City": "Amaravati",
+        "Date": "2019-01-02",
+        "AQI": 210.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.017028947395443472,
+        "near_diwali_window": false,
+        "diwali_distance_days": 56
+      },
+      {
+        "City": "Amaravati",
+        "Date": "2018-11-27",
+        "AQI": 190.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.016810923110738396,
+        "near_diwali_window": false,
+        "diwali_distance_days": 20
+      },
+      {
+        "City": "Amaravati",
+        "Date": "2019-01-07",
+        "AQI": 302.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.0008163964561481718,
+        "near_diwali_window": false,
+        "diwali_distance_days": 61
+      }
+    ],
+    "Amritsar": [
+      {
+        "City": "Amritsar",
+        "Date": "2017-11-28",
+        "AQI": 306.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.05238264333330889,
+        "near_diwali_window": false,
+        "diwali_distance_days": 40
+      },
+      {
+        "City": "Amritsar",
+        "Date": "2017-11-24",
+        "AQI": 302.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.04865828796748306,
+        "near_diwali_window": false,
+        "diwali_distance_days": 36
+      },
+      {
+        "City": "Amritsar",
+        "Date": "2019-05-08",
+        "AQI": 120.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.04339265506668921,
+        "near_diwali_window": false,
+        "diwali_distance_days": 172
+      },
+      {
+        "City": "Amritsar",
+        "Date": "2017-11-29",
+        "AQI": 317.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.04045299736600583,
+        "near_diwali_window": false,
+        "diwali_distance_days": 41
+      },
+      {
+        "City": "Amritsar",
+        "Date": "2019-04-03",
+        "AQI": 139.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.04003273422774534,
+        "near_diwali_window": false,
+        "diwali_distance_days": 147
+      },
+      {
+        "City": "Amritsar",
+        "Date": "2017-11-27",
+        "AQI": 313.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.03824329432380025,
+        "near_diwali_window": false,
+        "diwali_distance_days": 39
+      },
+      {
+        "City": "Amritsar",
+        "Date": "2017-12-01",
+        "AQI": 324.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.03523814217638921,
+        "near_diwali_window": false,
+        "diwali_distance_days": 43
+      },
+      {
+        "City": "Amritsar",
+        "Date": "2017-11-25",
+        "AQI": 322.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.03429014489309179,
+        "near_diwali_window": false,
+        "diwali_distance_days": 37
+      },
+      {
+        "City": "Amritsar",
+        "Date": "2017-11-26",
+        "AQI": 316.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.03415617161660345,
+        "near_diwali_window": false,
+        "diwali_distance_days": 38
+      },
+      {
+        "City": "Amritsar",
+        "Date": "2017-11-30",
+        "AQI": 323.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.024794650204428836,
+        "near_diwali_window": false,
+        "diwali_distance_days": 42
+      }
+    ],
+    "Bengaluru": [
+      {
+        "City": "Bengaluru",
+        "Date": "2016-01-17",
+        "AQI": 253.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.07613826069295893,
+        "near_diwali_window": false,
+        "diwali_distance_days": 67
+      },
+      {
+        "City": "Bengaluru",
+        "Date": "2016-01-18",
+        "AQI": 219.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.06244254823869355,
+        "near_diwali_window": false,
+        "diwali_distance_days": 68
+      },
+      {
+        "City": "Bengaluru",
+        "Date": "2015-01-21",
+        "AQI": NaN,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.059031132452882384,
+        "near_diwali_window": false,
+        "diwali_distance_days": 294
+      },
+      {
+        "City": "Bengaluru",
+        "Date": "2018-12-18",
+        "AQI": 225.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.05694683476959861,
+        "near_diwali_window": false,
+        "diwali_distance_days": 41
+      },
+      {
+        "City": "Bengaluru",
+        "Date": "2015-03-06",
+        "AQI": NaN,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.05610629015749691,
+        "near_diwali_window": false,
+        "diwali_distance_days": 250
+      },
+      {
+        "City": "Bengaluru",
+        "Date": "2015-03-07",
+        "AQI": NaN,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.053554216165631274,
+        "near_diwali_window": false,
+        "diwali_distance_days": 249
+      },
+      {
+        "City": "Bengaluru",
+        "Date": "2016-01-16",
+        "AQI": 130.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.05264009992523844,
+        "near_diwali_window": false,
+        "diwali_distance_days": 66
+      },
+      {
+        "City": "Bengaluru",
+        "Date": "2015-03-16",
+        "AQI": NaN,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.05205356759054636,
+        "near_diwali_window": false,
+        "diwali_distance_days": 240
+      },
+      {
+        "City": "Bengaluru",
+        "Date": "2015-03-15",
+        "AQI": NaN,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.049527267266884833,
+        "near_diwali_window": false,
+        "diwali_distance_days": 241
+      },
+      {
+        "City": "Bengaluru",
+        "Date": "2015-03-19",
+        "AQI": NaN,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.04636261846582579,
+        "near_diwali_window": false,
+        "diwali_distance_days": 237
+      }
+    ],
+    "Bhopal": [
+      {
+        "City": "Bhopal",
+        "Date": "2019-11-22",
+        "AQI": 274.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.011339698348461713,
+        "near_diwali_window": false,
+        "diwali_distance_days": 26
+      },
+      {
+        "City": "Bhopal",
+        "Date": "2019-10-31",
+        "AQI": 117.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.001450557949914888,
+        "near_diwali_window": true,
+        "diwali_distance_days": 4
+      },
+      {
+        "City": "Bhopal",
+        "Date": "2019-11-15",
+        "AQI": 224.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.0013147244692029991,
+        "near_diwali_window": false,
+        "diwali_distance_days": 19
+      }
+    ],
+    "Brajrajnagar": [
+      {
+        "City": "Brajrajnagar",
+        "Date": "2020-05-14",
+        "AQI": 178.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.1074180842347856,
+        "near_diwali_window": false,
+        "diwali_distance_days": 184
+      },
+      {
+        "City": "Brajrajnagar",
+        "Date": "2020-05-15",
+        "AQI": 131.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.10030829023055521,
+        "near_diwali_window": false,
+        "diwali_distance_days": 183
+      },
+      {
+        "City": "Brajrajnagar",
+        "Date": "2020-05-12",
+        "AQI": 117.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.07885525348566291,
+        "near_diwali_window": false,
+        "diwali_distance_days": 186
+      },
+      {
+        "City": "Brajrajnagar",
+        "Date": "2020-05-11",
+        "AQI": 117.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.0782544067613905,
+        "near_diwali_window": false,
+        "diwali_distance_days": 187
+      },
+      {
+        "City": "Brajrajnagar",
+        "Date": "2020-05-29",
+        "AQI": NaN,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.06714363031611026,
+        "near_diwali_window": false,
+        "diwali_distance_days": 169
+      },
+      {
+        "City": "Brajrajnagar",
+        "Date": "2020-05-13",
+        "AQI": 117.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.05834584363283091,
+        "near_diwali_window": false,
+        "diwali_distance_days": 185
+      },
+      {
+        "City": "Brajrajnagar",
+        "Date": "2020-04-09",
+        "AQI": 129.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.022081235224153617,
+        "near_diwali_window": false,
+        "diwali_distance_days": 165
+      },
+      {
+        "City": "Brajrajnagar",
+        "Date": "2020-05-16",
+        "AQI": 134.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.009082552253462772,
+        "near_diwali_window": false,
+        "diwali_distance_days": 182
+      },
+      {
+        "City": "Brajrajnagar",
+        "Date": "2020-04-08",
+        "AQI": 129.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.004156980912348174,
+        "near_diwali_window": false,
+        "diwali_distance_days": 164
+      }
+    ],
+    "Chandigarh": [
+      {
+        "City": "Chandigarh",
+        "Date": "2019-12-05",
+        "AQI": 204.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.016068170485859623,
+        "near_diwali_window": false,
+        "diwali_distance_days": 39
+      },
+      {
+        "City": "Chandigarh",
+        "Date": "2020-03-07",
+        "AQI": 35.0,
+        "AQI_Bucket": "Good",
+        "anomaly": true,
+        "anomaly_score": 0.0037362461792291857,
+        "near_diwali_window": false,
+        "diwali_distance_days": 132
+      },
+      {
+        "City": "Chandigarh",
+        "Date": "2019-11-27",
+        "AQI": 88.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.0023506809045241717,
+        "near_diwali_window": false,
+        "diwali_distance_days": 31
+      },
+      {
+        "City": "Chandigarh",
+        "Date": "2019-11-12",
+        "AQI": 270.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.00011355575587745914,
+        "near_diwali_window": false,
+        "diwali_distance_days": 16
+      }
+    ],
+    "Chennai": [
+      {
+        "City": "Chennai",
+        "Date": "2015-04-28",
+        "AQI": 136.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.09109856296311969,
+        "near_diwali_window": false,
+        "diwali_distance_days": 197
+      },
+      {
+        "City": "Chennai",
+        "Date": "2018-05-04",
+        "AQI": 127.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.07531859157739607,
+        "near_diwali_window": false,
+        "diwali_distance_days": 187
+      },
+      {
+        "City": "Chennai",
+        "Date": "2015-04-26",
+        "AQI": 102.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.041337721645164915,
+        "near_diwali_window": false,
+        "diwali_distance_days": 199
+      },
+      {
+        "City": "Chennai",
+        "Date": "2015-03-27",
+        "AQI": 408.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.04094127863722785,
+        "near_diwali_window": false,
+        "diwali_distance_days": 229
+      },
+      {
+        "City": "Chennai",
+        "Date": "2019-05-11",
+        "AQI": 126.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.03272670542629519,
+        "near_diwali_window": false,
+        "diwali_distance_days": 169
+      },
+      {
+        "City": "Chennai",
+        "Date": "2015-04-29",
+        "AQI": 130.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.024731756080219713,
+        "near_diwali_window": false,
+        "diwali_distance_days": 196
+      },
+      {
+        "City": "Chennai",
+        "Date": "2018-05-05",
+        "AQI": 128.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.02296171310509776,
+        "near_diwali_window": false,
+        "diwali_distance_days": 186
+      },
+      {
+        "City": "Chennai",
+        "Date": "2015-05-30",
+        "AQI": 206.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.01985204680819641,
+        "near_diwali_window": false,
+        "diwali_distance_days": 165
+      },
+      {
+        "City": "Chennai",
+        "Date": "2018-05-01",
+        "AQI": 92.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.017523613462747667,
+        "near_diwali_window": false,
+        "diwali_distance_days": 190
+      },
+      {
+        "City": "Chennai",
+        "Date": "2015-04-25",
+        "AQI": 130.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.015263078613135583,
+        "near_diwali_window": false,
+        "diwali_distance_days": 200
+      }
+    ],
+    "Coimbatore": [
+      {
+        "City": "Coimbatore",
+        "Date": "2019-12-18",
+        "AQI": 77.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.05220085660356333,
+        "near_diwali_window": false,
+        "diwali_distance_days": 52
+      },
+      {
+        "City": "Coimbatore",
+        "Date": "2019-12-19",
+        "AQI": 66.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.03632625139350765,
+        "near_diwali_window": false,
+        "diwali_distance_days": 53
+      },
+      {
+        "City": "Coimbatore",
+        "Date": "2019-12-15",
+        "AQI": 64.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.0072939900731274765,
+        "near_diwali_window": false,
+        "diwali_distance_days": 49
+      },
+      {
+        "City": "Coimbatore",
+        "Date": "2019-07-12",
+        "AQI": 70.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.0030840392035013098,
+        "near_diwali_window": false,
+        "diwali_distance_days": 107
+      }
+    ],
+    "Delhi": [
+      {
+        "City": "Delhi",
+        "Date": "2016-10-29",
+        "AQI": 554.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.09180064401358312,
+        "near_diwali_window": true,
+        "diwali_distance_days": 1
+      },
+      {
+        "City": "Delhi",
+        "Date": "2016-11-02",
+        "AQI": 593.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.09125741084577177,
+        "near_diwali_window": true,
+        "diwali_distance_days": 3
+      },
+      {
+        "City": "Delhi",
+        "Date": "2016-10-31",
+        "AQI": 520.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.07563665299655442,
+        "near_diwali_window": true,
+        "diwali_distance_days": 1
+      },
+      {
+        "City": "Delhi",
+        "Date": "2016-01-07",
+        "AQI": 535.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.07074090870569116,
+        "near_diwali_window": false,
+        "diwali_distance_days": 57
+      },
+      {
+        "City": "Delhi",
+        "Date": "2015-01-01",
+        "AQI": 472.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.06386230889349465,
+        "near_diwali_window": false,
+        "diwali_distance_days": 314
+      },
+      {
+        "City": "Delhi",
+        "Date": "2015-12-22",
+        "AQI": 326.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.05802937994312041,
+        "near_diwali_window": false,
+        "diwali_distance_days": 41
+      },
+      {
+        "City": "Delhi",
+        "Date": "2016-11-06",
+        "AQI": 676.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.05768211128069545,
+        "near_diwali_window": true,
+        "diwali_distance_days": 7
+      },
+      {
+        "City": "Delhi",
+        "Date": "2015-02-14",
+        "AQI": 377.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.05228061640416681,
+        "near_diwali_window": false,
+        "diwali_distance_days": 270
+      },
+      {
+        "City": "Delhi",
+        "Date": "2018-12-23",
+        "AQI": 557.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.052134565787593234,
+        "near_diwali_window": false,
+        "diwali_distance_days": 46
+      },
+      {
+        "City": "Delhi",
+        "Date": "2016-10-30",
+        "AQI": 522.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.05208512364908624,
+        "near_diwali_window": true,
+        "diwali_distance_days": 0
+      }
+    ],
+    "Ernakulam": [
+      {
+        "City": "Ernakulam",
+        "Date": "2020-01-29",
+        "AQI": 127.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.06593645845350948,
+        "near_diwali_window": false,
+        "diwali_distance_days": 94
+      },
+      {
+        "City": "Ernakulam",
+        "Date": "2020-06-12",
+        "AQI": 115.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.004949804837255822,
+        "near_diwali_window": false,
+        "diwali_distance_days": 155
+      }
+    ],
+    "Gurugram": [
+      {
+        "City": "Gurugram",
+        "Date": "2017-02-03",
+        "AQI": 443.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.07004545180803456,
+        "near_diwali_window": false,
+        "diwali_distance_days": 96
+      },
+      {
+        "City": "Gurugram",
+        "Date": "2016-10-20",
+        "AQI": 210.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.0557533160547129,
+        "near_diwali_window": false,
+        "diwali_distance_days": 10
+      },
+      {
+        "City": "Gurugram",
+        "Date": "2018-12-22",
+        "AQI": 215.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.05224592310903853,
+        "near_diwali_window": false,
+        "diwali_distance_days": 45
+      },
+      {
+        "City": "Gurugram",
+        "Date": "2016-10-21",
+        "AQI": 208.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.037090330810137906,
+        "near_diwali_window": false,
+        "diwali_distance_days": 9
+      },
+      {
+        "City": "Gurugram",
+        "Date": "2018-10-26",
+        "AQI": 375.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.03278359906012607,
+        "near_diwali_window": false,
+        "diwali_distance_days": 12
+      },
+      {
+        "City": "Gurugram",
+        "Date": "2018-12-24",
+        "AQI": 305.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.03240130968789734,
+        "near_diwali_window": false,
+        "diwali_distance_days": 47
+      },
+      {
+        "City": "Gurugram",
+        "Date": "2018-12-30",
+        "AQI": 423.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.020901956796575583,
+        "near_diwali_window": false,
+        "diwali_distance_days": 53
+      },
+      {
+        "City": "Gurugram",
+        "Date": "2020-03-17",
+        "AQI": 181.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.019632101433449622,
+        "near_diwali_window": false,
+        "diwali_distance_days": 142
+      },
+      {
+        "City": "Gurugram",
+        "Date": "2020-03-22",
+        "AQI": 168.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.019303334466120203,
+        "near_diwali_window": false,
+        "diwali_distance_days": 147
+      },
+      {
+        "City": "Gurugram",
+        "Date": "2018-12-31",
+        "AQI": 463.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.018321009626055873,
+        "near_diwali_window": false,
+        "diwali_distance_days": 54
+      }
+    ],
+    "Guwahati": [
+      {
+        "City": "Guwahati",
+        "Date": "2019-05-04",
+        "AQI": 79.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.19565002770595707,
+        "near_diwali_window": false,
+        "diwali_distance_days": 176
+      },
+      {
+        "City": "Guwahati",
+        "Date": "2020-01-15",
+        "AQI": 462.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.09830259962400156,
+        "near_diwali_window": false,
+        "diwali_distance_days": 80
+      },
+      {
+        "City": "Guwahati",
+        "Date": "2019-07-09",
+        "AQI": 42.0,
+        "AQI_Bucket": "Good",
+        "anomaly": true,
+        "anomaly_score": 0.019572733315712187,
+        "near_diwali_window": false,
+        "diwali_distance_days": 110
+      },
+      {
+        "City": "Guwahati",
+        "Date": "2019-03-18",
+        "AQI": 308.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.007466661162982113,
+        "near_diwali_window": false,
+        "diwali_distance_days": 131
+      },
+      {
+        "City": "Guwahati",
+        "Date": "2020-01-29",
+        "AQI": 285.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.006276152118028233,
+        "near_diwali_window": false,
+        "diwali_distance_days": 94
+      },
+      {
+        "City": "Guwahati",
+        "Date": "2020-02-13",
+        "AQI": 306.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.00010629476869516985,
+        "near_diwali_window": false,
+        "diwali_distance_days": 109
+      }
+    ],
+    "Hyderabad": [
+      {
+        "City": "Hyderabad",
+        "Date": "2017-04-12",
+        "AQI": 199.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.11572453884581313,
+        "near_diwali_window": false,
+        "diwali_distance_days": 164
+      },
+      {
+        "City": "Hyderabad",
+        "Date": "2019-01-09",
+        "AQI": 146.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.0846820424245146,
+        "near_diwali_window": false,
+        "diwali_distance_days": 63
+      },
+      {
+        "City": "Hyderabad",
+        "Date": "2017-12-22",
+        "AQI": 195.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.08144197811182219,
+        "near_diwali_window": false,
+        "diwali_distance_days": 64
+      },
+      {
+        "City": "Hyderabad",
+        "Date": "2018-11-14",
+        "AQI": 139.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.042661258129336854,
+        "near_diwali_window": true,
+        "diwali_distance_days": 7
+      },
+      {
+        "City": "Hyderabad",
+        "Date": "2018-02-01",
+        "AQI": 129.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.04158649374518353,
+        "near_diwali_window": false,
+        "diwali_distance_days": 105
+      },
+      {
+        "City": "Hyderabad",
+        "Date": "2019-03-07",
+        "AQI": 143.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.04052606506455747,
+        "near_diwali_window": false,
+        "diwali_distance_days": 120
+      },
+      {
+        "City": "Hyderabad",
+        "Date": "2017-12-20",
+        "AQI": 151.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.03376944426883177,
+        "near_diwali_window": false,
+        "diwali_distance_days": 62
+      },
+      {
+        "City": "Hyderabad",
+        "Date": "2018-10-27",
+        "AQI": 117.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.03325419996851309,
+        "near_diwali_window": false,
+        "diwali_distance_days": 11
+      },
+      {
+        "City": "Hyderabad",
+        "Date": "2018-02-02",
+        "AQI": 125.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.029165922102032393,
+        "near_diwali_window": false,
+        "diwali_distance_days": 106
+      },
+      {
+        "City": "Hyderabad",
+        "Date": "2018-11-13",
+        "AQI": 134.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.025997949080978855,
+        "near_diwali_window": true,
+        "diwali_distance_days": 6
+      }
+    ],
+    "Jaipur": [
+      {
+        "City": "Jaipur",
+        "Date": "2017-11-26",
+        "AQI": 305.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.06381325368255086,
+        "near_diwali_window": false,
+        "diwali_distance_days": 38
+      },
+      {
+        "City": "Jaipur",
+        "Date": "2020-02-18",
+        "AQI": 160.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.042723480371374634,
+        "near_diwali_window": false,
+        "diwali_distance_days": 114
+      },
+      {
+        "City": "Jaipur",
+        "Date": "2017-11-28",
+        "AQI": 203.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.04114381713476423,
+        "near_diwali_window": false,
+        "diwali_distance_days": 40
+      },
+      {
+        "City": "Jaipur",
+        "Date": "2017-11-29",
+        "AQI": 249.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.030359287551320557,
+        "near_diwali_window": false,
+        "diwali_distance_days": 41
+      },
+      {
+        "City": "Jaipur",
+        "Date": "2019-10-28",
+        "AQI": 355.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.014700207651784258,
+        "near_diwali_window": true,
+        "diwali_distance_days": 1
+      },
+      {
+        "City": "Jaipur",
+        "Date": "2018-01-13",
+        "AQI": 260.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.013289212821570917,
+        "near_diwali_window": false,
+        "diwali_distance_days": 86
+      },
+      {
+        "City": "Jaipur",
+        "Date": "2017-11-07",
+        "AQI": 275.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.013117596579791946,
+        "near_diwali_window": false,
+        "diwali_distance_days": 19
+      },
+      {
+        "City": "Jaipur",
+        "Date": "2017-11-12",
+        "AQI": 270.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.012686653056822261,
+        "near_diwali_window": false,
+        "diwali_distance_days": 24
+      },
+      {
+        "City": "Jaipur",
+        "Date": "2018-12-21",
+        "AQI": 244.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.008855015305673675,
+        "near_diwali_window": false,
+        "diwali_distance_days": 44
+      },
+      {
+        "City": "Jaipur",
+        "Date": "2018-11-13",
+        "AQI": 202.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.003855923609829781,
+        "near_diwali_window": true,
+        "diwali_distance_days": 6
+      }
+    ],
+    "Jorapokhar": [
+      {
+        "City": "Jorapokhar",
+        "Date": "2020-02-20",
+        "AQI": 256.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.052030125724921716,
+        "near_diwali_window": false,
+        "diwali_distance_days": 116
+      },
+      {
+        "City": "Jorapokhar",
+        "Date": "2020-03-21",
+        "AQI": 184.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.029944817631537446,
+        "near_diwali_window": false,
+        "diwali_distance_days": 146
+      },
+      {
+        "City": "Jorapokhar",
+        "Date": "2019-01-09",
+        "AQI": 277.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.02704231191702111,
+        "near_diwali_window": false,
+        "diwali_distance_days": 63
+      },
+      {
+        "City": "Jorapokhar",
+        "Date": "2020-06-02",
+        "AQI": 236.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.026739040559407012,
+        "near_diwali_window": false,
+        "diwali_distance_days": 165
+      },
+      {
+        "City": "Jorapokhar",
+        "Date": "2020-03-19",
+        "AQI": 164.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.025564748538051463,
+        "near_diwali_window": false,
+        "diwali_distance_days": 144
+      },
+      {
+        "City": "Jorapokhar",
+        "Date": "2020-04-04",
+        "AQI": 148.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.022423298529278934,
+        "near_diwali_window": false,
+        "diwali_distance_days": 160
+      },
+      {
+        "City": "Jorapokhar",
+        "Date": "2020-03-22",
+        "AQI": 184.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.019952483173574787,
+        "near_diwali_window": false,
+        "diwali_distance_days": 147
+      },
+      {
+        "City": "Jorapokhar",
+        "Date": "2020-02-21",
+        "AQI": 269.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.01057549159718496,
+        "near_diwali_window": false,
+        "diwali_distance_days": 117
+      },
+      {
+        "City": "Jorapokhar",
+        "Date": "2020-04-05",
+        "AQI": 175.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.010389864260923143,
+        "near_diwali_window": false,
+        "diwali_distance_days": 161
+      },
+      {
+        "City": "Jorapokhar",
+        "Date": "2020-04-02",
+        "AQI": 193.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.00990010208228398,
+        "near_diwali_window": false,
+        "diwali_distance_days": 158
+      }
+    ],
+    "Kochi": [
+      {
+        "City": "Kochi",
+        "Date": "2020-01-22",
+        "AQI": NaN,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.03360853249754703,
+        "near_diwali_window": false,
+        "diwali_distance_days": 87
+      },
+      {
+        "City": "Kochi",
+        "Date": "2020-02-19",
+        "AQI": 277.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.018717796536961595,
+        "near_diwali_window": false,
+        "diwali_distance_days": 115
+      }
+    ],
+    "Kolkata": [
+      {
+        "City": "Kolkata",
+        "Date": "2019-01-22",
+        "AQI": 463.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.08826445599523203,
+        "near_diwali_window": false,
+        "diwali_distance_days": 76
+      },
+      {
+        "City": "Kolkata",
+        "Date": "2020-01-15",
+        "AQI": 338.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.06953318439270517,
+        "near_diwali_window": false,
+        "diwali_distance_days": 80
+      },
+      {
+        "City": "Kolkata",
+        "Date": "2020-01-14",
+        "AQI": 286.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.04156614276549997,
+        "near_diwali_window": false,
+        "diwali_distance_days": 79
+      },
+      {
+        "City": "Kolkata",
+        "Date": "2019-01-21",
+        "AQI": 425.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.016799010032324868,
+        "near_diwali_window": false,
+        "diwali_distance_days": 75
+      },
+      {
+        "City": "Kolkata",
+        "Date": "2019-01-03",
+        "AQI": 363.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.014488292139110959,
+        "near_diwali_window": false,
+        "diwali_distance_days": 57
+      },
+      {
+        "City": "Kolkata",
+        "Date": "2019-01-14",
+        "AQI": 408.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.008904292805219871,
+        "near_diwali_window": false,
+        "diwali_distance_days": 68
+      },
+      {
+        "City": "Kolkata",
+        "Date": "2019-01-19",
+        "AQI": 421.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.0023489531957101573,
+        "near_diwali_window": false,
+        "diwali_distance_days": 73
+      },
+      {
+        "City": "Kolkata",
+        "Date": "2019-01-23",
+        "AQI": 475.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.0013197196037646464,
+        "near_diwali_window": false,
+        "diwali_distance_days": 77
+      },
+      {
+        "City": "Kolkata",
+        "Date": "2020-01-16",
+        "AQI": 347.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.0002731875269759154,
+        "near_diwali_window": false,
+        "diwali_distance_days": 81
+      }
+    ],
+    "Lucknow": [
+      {
+        "City": "Lucknow",
+        "Date": "2020-01-01",
+        "AQI": 442.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.05992623067946101,
+        "near_diwali_window": false,
+        "diwali_distance_days": 66
+      },
+      {
+        "City": "Lucknow",
+        "Date": "2016-02-11",
+        "AQI": 392.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.05511273604177336,
+        "near_diwali_window": false,
+        "diwali_distance_days": 92
+      },
+      {
+        "City": "Lucknow",
+        "Date": "2016-02-12",
+        "AQI": 377.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.05259342494892294,
+        "near_diwali_window": false,
+        "diwali_distance_days": 93
+      },
+      {
+        "City": "Lucknow",
+        "Date": "2017-12-20",
+        "AQI": 543.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.048099887719998846,
+        "near_diwali_window": false,
+        "diwali_distance_days": 62
+      },
+      {
+        "City": "Lucknow",
+        "Date": "2017-11-14",
+        "AQI": 581.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.039024035441590055,
+        "near_diwali_window": false,
+        "diwali_distance_days": 26
+      },
+      {
+        "City": "Lucknow",
+        "Date": "2019-01-02",
+        "AQI": 457.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.03863813623500589,
+        "near_diwali_window": false,
+        "diwali_distance_days": 56
+      },
+      {
+        "City": "Lucknow",
+        "Date": "2016-02-10",
+        "AQI": 366.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.032066949663217104,
+        "near_diwali_window": false,
+        "diwali_distance_days": 91
+      },
+      {
+        "City": "Lucknow",
+        "Date": "2017-11-29",
+        "AQI": 364.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.029240054063225718,
+        "near_diwali_window": false,
+        "diwali_distance_days": 41
+      },
+      {
+        "City": "Lucknow",
+        "Date": "2016-02-06",
+        "AQI": 384.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.020150064163889425,
+        "near_diwali_window": false,
+        "diwali_distance_days": 87
+      },
+      {
+        "City": "Lucknow",
+        "Date": "2018-12-10",
+        "AQI": 394.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.01873337948719289,
+        "near_diwali_window": false,
+        "diwali_distance_days": 33
+      }
+    ],
+    "Mumbai": [
+      {
+        "City": "Mumbai",
+        "Date": "2018-11-10",
+        "AQI": 307.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.050094712953561826,
+        "near_diwali_window": true,
+        "diwali_distance_days": 3
+      },
+      {
+        "City": "Mumbai",
+        "Date": "2018-11-08",
+        "AQI": 299.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.04522230474206157,
+        "near_diwali_window": true,
+        "diwali_distance_days": 1
+      },
+      {
+        "City": "Mumbai",
+        "Date": "2019-01-03",
+        "AQI": 239.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.040362256517429085,
+        "near_diwali_window": false,
+        "diwali_distance_days": 57
+      },
+      {
+        "City": "Mumbai",
+        "Date": "2020-02-19",
+        "AQI": 224.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.03900532296964876,
+        "near_diwali_window": false,
+        "diwali_distance_days": 115
+      },
+      {
+        "City": "Mumbai",
+        "Date": "2020-02-28",
+        "AQI": 173.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.030042866860739204,
+        "near_diwali_window": false,
+        "diwali_distance_days": 124
+      },
+      {
+        "City": "Mumbai",
+        "Date": "2019-01-17",
+        "AQI": 184.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.022564631307703475,
+        "near_diwali_window": false,
+        "diwali_distance_days": 71
+      },
+      {
+        "City": "Mumbai",
+        "Date": "2019-01-04",
+        "AQI": 221.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.019734360133521478,
+        "near_diwali_window": false,
+        "diwali_distance_days": 58
+      },
+      {
+        "City": "Mumbai",
+        "Date": "2020-02-29",
+        "AQI": 193.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.01917996404363187,
+        "near_diwali_window": false,
+        "diwali_distance_days": 125
+      },
+      {
+        "City": "Mumbai",
+        "Date": "2019-01-19",
+        "AQI": 190.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.01780065348429627,
+        "near_diwali_window": false,
+        "diwali_distance_days": 73
+      },
+      {
+        "City": "Mumbai",
+        "Date": "2019-01-11",
+        "AQI": 201.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.015294925879537291,
+        "near_diwali_window": false,
+        "diwali_distance_days": 65
+      }
+    ],
+    "Patna": [
+      {
+        "City": "Patna",
+        "Date": "2019-10-17",
+        "AQI": 299.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.059930904897571136,
+        "near_diwali_window": false,
+        "diwali_distance_days": 10
+      },
+      {
+        "City": "Patna",
+        "Date": "2019-10-18",
+        "AQI": 313.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.057270405647048994,
+        "near_diwali_window": false,
+        "diwali_distance_days": 9
+      },
+      {
+        "City": "Patna",
+        "Date": "2019-11-13",
+        "AQI": 358.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.050629194620622764,
+        "near_diwali_window": false,
+        "diwali_distance_days": 17
+      },
+      {
+        "City": "Patna",
+        "Date": "2017-11-10",
+        "AQI": 439.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.045668615269922386,
+        "near_diwali_window": false,
+        "diwali_distance_days": 22
+      },
+      {
+        "City": "Patna",
+        "Date": "2019-11-14",
+        "AQI": 396.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.0428400398738501,
+        "near_diwali_window": false,
+        "diwali_distance_days": 18
+      },
+      {
+        "City": "Patna",
+        "Date": "2015-12-30",
+        "AQI": 507.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.04163661667661467,
+        "near_diwali_window": false,
+        "diwali_distance_days": 49
+      },
+      {
+        "City": "Patna",
+        "Date": "2019-10-30",
+        "AQI": 364.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.031445281320262586,
+        "near_diwali_window": true,
+        "diwali_distance_days": 3
+      },
+      {
+        "City": "Patna",
+        "Date": "2019-09-11",
+        "AQI": 109.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.02885434272136722,
+        "near_diwali_window": false,
+        "diwali_distance_days": 46
+      },
+      {
+        "City": "Patna",
+        "Date": "2015-12-20",
+        "AQI": 490.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.019257660429623402,
+        "near_diwali_window": false,
+        "diwali_distance_days": 39
+      },
+      {
+        "City": "Patna",
+        "Date": "2015-12-31",
+        "AQI": 586.0,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.01733342406998839,
+        "near_diwali_window": false,
+        "diwali_distance_days": 50
+      }
+    ],
+    "Shillong": [
+      {
+        "City": "Shillong",
+        "Date": "2019-09-02",
+        "AQI": 31.0,
+        "AQI_Bucket": "Good",
+        "anomaly": true,
+        "anomaly_score": 0.054145633570838125,
+        "near_diwali_window": false,
+        "diwali_distance_days": 55
+      },
+      {
+        "City": "Shillong",
+        "Date": "2019-09-03",
+        "AQI": 31.0,
+        "AQI_Bucket": "Good",
+        "anomaly": true,
+        "anomaly_score": 0.047328140935847474,
+        "near_diwali_window": false,
+        "diwali_distance_days": 54
+      },
+      {
+        "City": "Shillong",
+        "Date": "2020-03-10",
+        "AQI": 71.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.006610459954999426,
+        "near_diwali_window": false,
+        "diwali_distance_days": 135
+      }
+    ],
+    "Talcher": [
+      {
+        "City": "Talcher",
+        "Date": "2018-02-22",
+        "AQI": 474.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.07127679801893927,
+        "near_diwali_window": false,
+        "diwali_distance_days": 126
+      },
+      {
+        "City": "Talcher",
+        "Date": "2018-03-04",
+        "AQI": 484.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.04919382944420558,
+        "near_diwali_window": false,
+        "diwali_distance_days": 136
+      },
+      {
+        "City": "Talcher",
+        "Date": "2018-02-23",
+        "AQI": 452.0,
+        "AQI_Bucket": "Severe",
+        "anomaly": true,
+        "anomaly_score": 0.04627334821815887,
+        "near_diwali_window": false,
+        "diwali_distance_days": 127
+      },
+      {
+        "City": "Talcher",
+        "Date": "2018-03-20",
+        "AQI": NaN,
+        "AQI_Bucket": NaN,
+        "anomaly": true,
+        "anomaly_score": 0.041758716537933394,
+        "near_diwali_window": false,
+        "diwali_distance_days": 152
+      },
+      {
+        "City": "Talcher",
+        "Date": "2019-11-30",
+        "AQI": 304.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.017435188622203945,
+        "near_diwali_window": false,
+        "diwali_distance_days": 34
+      },
+      {
+        "City": "Talcher",
+        "Date": "2019-12-03",
+        "AQI": 245.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.010011598900628638,
+        "near_diwali_window": false,
+        "diwali_distance_days": 37
+      },
+      {
+        "City": "Talcher",
+        "Date": "2018-11-06",
+        "AQI": 246.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.009058022635450635,
+        "near_diwali_window": true,
+        "diwali_distance_days": 1
+      },
+      {
+        "City": "Talcher",
+        "Date": "2018-10-16",
+        "AQI": 46.0,
+        "AQI_Bucket": "Good",
+        "anomaly": true,
+        "anomaly_score": 0.006704856054809971,
+        "near_diwali_window": false,
+        "diwali_distance_days": 22
+      },
+      {
+        "City": "Talcher",
+        "Date": "2019-12-01",
+        "AQI": 280.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.0011951134865221258,
+        "near_diwali_window": false,
+        "diwali_distance_days": 35
+      }
+    ],
+    "Thiruvananthapuram": [
+      {
+        "City": "Thiruvananthapuram",
+        "Date": "2020-05-09",
+        "AQI": 63.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.046434369400656816,
+        "near_diwali_window": false,
+        "diwali_distance_days": 189
+      },
+      {
+        "City": "Thiruvananthapuram",
+        "Date": "2020-05-08",
+        "AQI": 61.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.045623539641235555,
+        "near_diwali_window": false,
+        "diwali_distance_days": 190
+      },
+      {
+        "City": "Thiruvananthapuram",
+        "Date": "2020-05-11",
+        "AQI": 66.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.04154143106568864,
+        "near_diwali_window": false,
+        "diwali_distance_days": 187
+      },
+      {
+        "City": "Thiruvananthapuram",
+        "Date": "2020-05-07",
+        "AQI": 59.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.03769943462115721,
+        "near_diwali_window": false,
+        "diwali_distance_days": 191
+      },
+      {
+        "City": "Thiruvananthapuram",
+        "Date": "2020-05-05",
+        "AQI": 63.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.035890661473347074,
+        "near_diwali_window": false,
+        "diwali_distance_days": 191
+      },
+      {
+        "City": "Thiruvananthapuram",
+        "Date": "2020-05-06",
+        "AQI": 66.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.035547148136696016,
+        "near_diwali_window": false,
+        "diwali_distance_days": 192
+      },
+      {
+        "City": "Thiruvananthapuram",
+        "Date": "2019-12-24",
+        "AQI": 101.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.027039643509667255,
+        "near_diwali_window": false,
+        "diwali_distance_days": 58
+      },
+      {
+        "City": "Thiruvananthapuram",
+        "Date": "2020-05-10",
+        "AQI": 63.0,
+        "AQI_Bucket": "Satisfactory",
+        "anomaly": true,
+        "anomaly_score": 0.02637063332685341,
+        "near_diwali_window": false,
+        "diwali_distance_days": 188
+      },
+      {
+        "City": "Thiruvananthapuram",
+        "Date": "2020-02-10",
+        "AQI": 215.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.017863229558031324,
+        "near_diwali_window": false,
+        "diwali_distance_days": 106
+      },
+      {
+        "City": "Thiruvananthapuram",
+        "Date": "2019-12-27",
+        "AQI": 103.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.01169953244974109,
+        "near_diwali_window": false,
+        "diwali_distance_days": 61
+      }
+    ],
+    "Visakhapatnam": [
+      {
+        "City": "Visakhapatnam",
+        "Date": "2018-02-24",
+        "AQI": 195.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.08974031731827681,
+        "near_diwali_window": false,
+        "diwali_distance_days": 128
+      },
+      {
+        "City": "Visakhapatnam",
+        "Date": "2019-01-08",
+        "AQI": 296.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.05531856708384553,
+        "near_diwali_window": false,
+        "diwali_distance_days": 62
+      },
+      {
+        "City": "Visakhapatnam",
+        "Date": "2018-01-04",
+        "AQI": 231.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.040511605840893306,
+        "near_diwali_window": false,
+        "diwali_distance_days": 77
+      },
+      {
+        "City": "Visakhapatnam",
+        "Date": "2016-11-25",
+        "AQI": 109.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.029923903581063893,
+        "near_diwali_window": false,
+        "diwali_distance_days": 26
+      },
+      {
+        "City": "Visakhapatnam",
+        "Date": "2019-02-07",
+        "AQI": 283.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.024831912211719875,
+        "near_diwali_window": false,
+        "diwali_distance_days": 92
+      },
+      {
+        "City": "Visakhapatnam",
+        "Date": "2020-01-14",
+        "AQI": 326.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.023446972726537396,
+        "near_diwali_window": false,
+        "diwali_distance_days": 79
+      },
+      {
+        "City": "Visakhapatnam",
+        "Date": "2018-02-25",
+        "AQI": 232.0,
+        "AQI_Bucket": "Poor",
+        "anomaly": true,
+        "anomaly_score": 0.021694077126783173,
+        "near_diwali_window": false,
+        "diwali_distance_days": 129
+      },
+      {
+        "City": "Visakhapatnam",
+        "Date": "2019-01-03",
+        "AQI": 319.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.018423865656268967,
+        "near_diwali_window": false,
+        "diwali_distance_days": 57
+      },
+      {
+        "City": "Visakhapatnam",
+        "Date": "2016-09-27",
+        "AQI": 108.0,
+        "AQI_Bucket": "Moderate",
+        "anomaly": true,
+        "anomaly_score": 0.017506411171490988,
+        "near_diwali_window": false,
+        "diwali_distance_days": 33
+      },
+      {
+        "City": "Visakhapatnam",
+        "Date": "2019-01-14",
+        "AQI": 343.0,
+        "AQI_Bucket": "Very Poor",
+        "anomaly": true,
+        "anomaly_score": 0.01264568959580381,
+        "near_diwali_window": false,
+        "diwali_distance_days": 68
+      }
+    ]
+  },
+  "event_check_note": "Among the top 10 anomalies per city, 14 fall within seven days of the listed Diwali dates. This is a temporal overlap check only; it does not establish that Diwali caused the anomaly. Anomalies outside that window may reflect weather, local emissions, measurement issues, or other events."
+}

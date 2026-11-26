@@ -1,0 +1,378 @@
+{
+  "protocol": {
+    "selection": "Lowest validation RMSE; no test metrics used to select the winner.",
+    "search": "RandomizedSearchCV with sklearn TimeSeriesSplit folds over unique training target dates only.",
+    "test_access": "All fitted candidates were scored once after validation winner selection to satisfy the comparison report; no test-based tuning or selection.",
+    "test_covid_note": "2020 includes the COVID-19 lockdown period.",
+    "search_metric": "RMSE",
+    "n_iter": 5,
+    "cv_splits": 3,
+    "train_rows": 13558,
+    "validation_rows": 7090,
+    "test_rows": 4516,
+    "unavailable_models": [
+      "LightGBM (not installed)"
+    ]
+  },
+  "winner": "XGBoost Regressor",
+  "beats_persistence_on_validation": true,
+  "validation_diagnostic": "XGBoost Regressor validation RMSE=32.860 vs persistence=51.793 (36.56% lower error). Top validation results: XGBoost Regressor=32.860, Random Forest=34.798, Lasso=38.252, Ridge=38.391, Linear Regression=38.407.",
+  "models": {
+    "Linear Regression": {
+      "best_params": {
+        "model__fit_intercept": true
+      },
+      "best_cv_score": 50.1601533450806,
+      "cv_metric": "RMSE",
+      "validation_metrics": {
+        "n": 7090,
+        "MAE": 23.34637013679941,
+        "RMSE": 38.407392956059965,
+        "R2": 0.8385168684162174,
+        "MAPE_percent": 19.576385156087028,
+        "mape_nonzero_n": 7090,
+        "mape_zero_actual_n": 0
+      },
+      "validation_predictions_cached": true,
+      "test_metrics": {
+        "n": 4516,
+        "MAE": 20.034930519176953,
+        "RMSE": 30.258504777594553,
+        "R2": 0.8162122249710693,
+        "MAPE_percent": 21.879282594988776,
+        "mape_nonzero_n": 4516,
+        "mape_zero_actual_n": 0
+      }
+    },
+    "Ridge": {
+      "best_params": {
+        "model__alpha": 0.5213933532255158,
+        "model__fit_intercept": true
+      },
+      "best_cv_score": 49.24085425390789,
+      "cv_metric": "RMSE",
+      "validation_metrics": {
+        "n": 7090,
+        "MAE": 23.345139956110092,
+        "RMSE": 38.39139293151474,
+        "R2": 0.8386513839714279,
+        "MAPE_percent": 19.575259402995474,
+        "mape_nonzero_n": 7090,
+        "mape_zero_actual_n": 0
+      },
+      "validation_predictions_cached": true,
+      "test_metrics": {
+        "n": 4516,
+        "MAE": 20.04733214238785,
+        "RMSE": 30.254355592420524,
+        "R2": 0.8162626251632404,
+        "MAPE_percent": 21.90254647546396,
+        "mape_nonzero_n": 4516,
+        "mape_zero_actual_n": 0
+      }
+    },
+    "Lasso": {
+      "best_params": {
+        "model__alpha": 0.18757942743012063,
+        "model__fit_intercept": true
+      },
+      "best_cv_score": 46.61028921976447,
+      "cv_metric": "RMSE",
+      "validation_metrics": {
+        "n": 7090,
+        "MAE": 23.074121151111814,
+        "RMSE": 38.25237106060019,
+        "R2": 0.8398178106895086,
+        "MAPE_percent": 19.00127976176066,
+        "mape_nonzero_n": 7090,
+        "mape_zero_actual_n": 0
+      },
+      "validation_predictions_cached": true,
+      "test_metrics": {
+        "n": 4516,
+        "MAE": 19.458725937434068,
+        "RMSE": 29.38873617395226,
+        "R2": 0.8266261819543318,
+        "MAPE_percent": 20.768915510719697,
+        "mape_nonzero_n": 4516,
+        "mape_zero_actual_n": 0
+      }
+    },
+    "ElasticNet": {
+      "best_params": {
+        "model__alpha": 0.12083448072469044,
+        "model__fit_intercept": true,
+        "model__l1_ratio": 0.716365760844687
+      },
+      "best_cv_score": 47.64605822818311,
+      "cv_metric": "RMSE",
+      "validation_metrics": {
+        "n": 7090,
+        "MAE": 23.80263480405591,
+        "RMSE": 38.83428365183736,
+        "R2": 0.8349072118262855,
+        "MAPE_percent": 19.978041140945724,
+        "mape_nonzero_n": 7090,
+        "mape_zero_actual_n": 0
+      },
+      "validation_predictions_cached": true,
+      "test_metrics": {
+        "n": 4516,
+        "MAE": 20.49652753780302,
+        "RMSE": 30.076914265447307,
+        "R2": 0.8184115386724843,
+        "MAPE_percent": 22.652119842773015,
+        "mape_nonzero_n": 4516,
+        "mape_zero_actual_n": 0
+      }
+    },
+    "SVR (RBF)": {
+      "best_params": {
+        "model__C": 11.291684193165944,
+        "model__epsilon": 0.5575901216021029,
+        "model__gamma": "scale"
+      },
+      "best_cv_score": 59.261838751175105,
+      "cv_metric": "RMSE",
+      "validation_metrics": {
+        "n": 7090,
+        "MAE": 25.95645833784056,
+        "RMSE": 41.44994287147045,
+        "R2": 0.8119188039363159,
+        "MAPE_percent": 21.41009948365981,
+        "mape_nonzero_n": 7090,
+        "mape_zero_actual_n": 0
+      },
+      "validation_predictions_cached": true,
+      "test_metrics": {
+        "n": 4516,
+        "MAE": 19.599531627761518,
+        "RMSE": 31.445139794508293,
+        "R2": 0.8015145151201745,
+        "MAPE_percent": 21.355091970880675,
+        "mape_nonzero_n": 4516,
+        "mape_zero_actual_n": 0
+      }
+    },
+    "Random Forest": {
+      "best_params": {
+        "model__n_estimators": 40,
+        "model__min_samples_leaf": 4,
+        "model__max_leaf_nodes": 128,
+        "model__max_features": 0.5,
+        "model__max_depth": 8
+      },
+      "best_cv_score": 46.02565778491506,
+      "cv_metric": "RMSE",
+      "validation_metrics": {
+        "n": 7090,
+        "MAE": 22.83666838390479,
+        "RMSE": 34.797530470151024,
+        "R2": 0.8674455375395513,
+        "MAPE_percent": 19.505847914441595,
+        "mape_nonzero_n": 7090,
+        "mape_zero_actual_n": 0
+      },
+      "validation_predictions_cached": true,
+      "test_metrics": {
+        "n": 4516,
+        "MAE": 18.768160525880322,
+        "RMSE": 29.056579201725466,
+        "R2": 0.830523041676516,
+        "MAPE_percent": 22.28104117997325,
+        "mape_nonzero_n": 4516,
+        "mape_zero_actual_n": 0
+      }
+    },
+    "Gradient Boosting": {
+      "best_params": {
+        "model__learning_rate": 0.05667636271190906,
+        "model__max_depth": 3,
+        "model__max_features": "sqrt",
+        "model__n_estimators": 60,
+        "model__subsample": 0.75
+      },
+      "best_cv_score": 51.391422557324724,
+      "cv_metric": "RMSE",
+      "validation_metrics": {
+        "n": 7090,
+        "MAE": 27.939379750560622,
+        "RMSE": 40.492280126684875,
+        "R2": 0.8205092920193968,
+        "MAPE_percent": 24.83420900028538,
+        "mape_nonzero_n": 7090,
+        "mape_zero_actual_n": 0
+      },
+      "validation_predictions_cached": true,
+      "test_metrics": {
+        "n": 4516,
+        "MAE": 23.595495307582503,
+        "RMSE": 33.95883275915921,
+        "R2": 0.7685126830364781,
+        "MAPE_percent": 30.620060261771908,
+        "mape_nonzero_n": 4516,
+        "mape_zero_actual_n": 0
+      }
+    },
+    "XGBoost Regressor": {
+      "best_params": {
+        "model__colsample_bytree": 0.9010922741479602,
+        "model__learning_rate": 0.04851711825160748,
+        "model__max_depth": 3,
+        "model__n_estimators": 150,
+        "model__reg_lambda": 7.1828446165817805,
+        "model__subsample": 0.938545175065828
+      },
+      "best_cv_score": 43.35076608313176,
+      "cv_metric": "RMSE",
+      "validation_metrics": {
+        "n": 7090,
+        "MAE": 21.278731916720844,
+        "RMSE": 32.86000220759363,
+        "R2": 0.8817958615684058,
+        "MAPE_percent": 17.465375300788054,
+        "mape_nonzero_n": 7090,
+        "mape_zero_actual_n": 0
+      },
+      "validation_predictions_cached": true,
+      "test_metrics": {
+        "n": 4516,
+        "MAE": 17.398245690035758,
+        "RMSE": 27.510565130149484,
+        "R2": 0.8480779833297156,
+        "MAPE_percent": 19.36690956351835,
+        "mape_nonzero_n": 4516,
+        "mape_zero_actual_n": 0
+      }
+    }
+  },
+  "baselines": {
+    "validation": {
+      "persistence": {
+        "n": 7063,
+        "MAE": 25.771202038793714,
+        "RMSE": 51.79328104580219,
+        "R2": 0.706862091654737,
+        "MAPE_percent": 18.26798803084199,
+        "mape_nonzero_n": 7063,
+        "mape_zero_actual_n": 0
+      },
+      "7-day rolling mean": {
+        "n": 6908,
+        "MAE": 34.222061378112336,
+        "RMSE": 60.09910882045953,
+        "R2": 0.6064010878566437,
+        "MAPE_percent": 25.1698868561174,
+        "mape_nonzero_n": 6908,
+        "mape_zero_actual_n": 0
+      },
+      "global mean": {
+        "n": 7090,
+        "MAE": 85.72295325874667,
+        "RMSE": 100.1536230998653,
+        "R2": -0.09807204346259857,
+        "MAPE_percent": 89.80266126338383,
+        "mape_nonzero_n": 7090,
+        "mape_zero_actual_n": 0
+      }
+    },
+    "test": {
+      "persistence": {
+        "n": 4498,
+        "MAE": 18.26945309026234,
+        "RMSE": 37.17437548869726,
+        "R2": 0.7224894769382574,
+        "MAPE_percent": 15.526548505022376,
+        "mape_nonzero_n": 4498,
+        "mape_zero_actual_n": 0
+      },
+      "7-day rolling mean": {
+        "n": 4394,
+        "MAE": 23.728330840756875,
+        "RMSE": 41.32793326391001,
+        "R2": 0.6571465374261218,
+        "MAPE_percent": 22.175608946187022,
+        "mape_nonzero_n": 4394,
+        "mape_zero_actual_n": 0
+      },
+      "global mean": {
+        "n": 4516,
+        "MAE": 84.13642022967035,
+        "RMSE": 93.72598716351838,
+        "R2": -0.7633630636297863,
+        "MAPE_percent": 124.19837705589065,
+        "mape_nonzero_n": 4516,
+        "mape_zero_actual_n": 0
+      }
+    }
+  },
+  "test_subperiod_metrics": {
+    "test Jan-Feb 2020": {
+      "persistence": {
+        "n": 1422,
+        "MAE": 29.109001406469762,
+        "RMSE": 53.141407038706134,
+        "R2": 0.6471166521455605,
+        "MAPE_percent": 18.32164248226787,
+        "mape_nonzero_n": 1422,
+        "mape_zero_actual_n": 0
+      },
+      "7-day rolling mean": {
+        "n": 1394,
+        "MAE": 36.87671654027464,
+        "RMSE": 55.961145418084214,
+        "R2": 0.6072399449752262,
+        "MAPE_percent": 26.136651094874875,
+        "mape_nonzero_n": 1394,
+        "mape_zero_actual_n": 0
+      },
+      "global mean": {
+        "n": 1427,
+        "MAE": 76.63598495001825,
+        "RMSE": 90.81316505529506,
+        "R2": -0.029600298181028828,
+        "MAPE_percent": 65.27767794684262,
+        "mape_nonzero_n": 1427,
+        "mape_zero_actual_n": 0
+      }
+    },
+    "test Apr-May 2020": {
+      "persistence": {
+        "n": 1532,
+        "MAE": 11.274151436031332,
+        "RMSE": 18.481661223130878,
+        "R2": 0.7939444100554613,
+        "MAPE_percent": 12.792930744606808,
+        "mape_nonzero_n": 1532,
+        "mape_zero_actual_n": 0
+      },
+      "7-day rolling mean": {
+        "n": 1497,
+        "MAE": 14.350510544899322,
+        "RMSE": 21.979123686848798,
+        "R2": 0.7084065574330363,
+        "MAPE_percent": 17.80871935030493,
+        "mape_nonzero_n": 1497,
+        "mape_zero_actual_n": 0
+      },
+      "global mean": {
+        "n": 1538,
+        "MAE": 87.70259364429774,
+        "RMSE": 94.73864052278424,
+        "R2": -4.420342622288718,
+        "MAPE_percent": 152.9798030508052,
+        "mape_nonzero_n": 1538,
+        "mape_zero_actual_n": 0
+      }
+    }
+  },
+  "artifacts": {
+    "comparison_csv": "C:\\Users\\anaha\\Desktop\\AQORA\\ml\\reports\\regression\\model_comparison.csv",
+    "comparison_json": "C:\\Users\\anaha\\Desktop\\AQORA\\ml\\reports\\regression\\model_comparison.json",
+    "comparison_chart": "C:\\Users\\anaha\\Desktop\\AQORA\\ml\\reports\\regression\\model_comparison.png",
+    "per_city_season_errors": "C:\\Users\\anaha\\Desktop\\AQORA\\ml\\reports\\regression\\per_city_per_season_errors.csv",
+    "best_model": "C:\\Users\\anaha\\Desktop\\AQORA\\ml\\models\\aqi_regressor.joblib",
+    "metadata": "C:\\Users\\anaha\\Desktop\\AQORA\\ml\\models\\aqi_regressor_metadata.json",
+    "feature_list": "C:\\Users\\anaha\\Desktop\\AQORA\\ml\\models\\aqi_regressor_features.json"
+  }
+}

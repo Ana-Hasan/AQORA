@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "seed": 2026,
+  "sampled_rows": 12,
+  "single_row_matches": 12,
+  "future_perturbation_checks": 12,
+  "feature_count": 164,
+  "features_after_day_t_used": false
+}

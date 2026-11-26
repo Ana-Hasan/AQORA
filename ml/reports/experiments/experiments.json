@@ -1,0 +1,929 @@
+{
+  "experiments": [
+    {
+      "task": "regression",
+      "name": "importance top 25, correlation below 0.95",
+      "metric": "RMSE",
+      "before": 32.860002,
+      "after": 32.926164,
+      "decision": "rejected",
+      "details": "23 features remain after train-only absolute-correlation filtering"
+    },
+    {
+      "task": "regression",
+      "name": "importance top 50, correlation below 0.95",
+      "metric": "RMSE",
+      "before": 32.860002,
+      "after": 32.84369,
+      "decision": "kept",
+      "details": "47 features remain after train-only absolute-correlation filtering"
+    },
+    {
+      "task": "regression",
+      "name": "importance top 100, correlation below 0.95",
+      "metric": "RMSE",
+      "before": 32.860002,
+      "after": 32.841469,
+      "decision": "kept",
+      "details": "91 features remain after train-only absolute-correlation filtering"
+    },
+    {
+      "task": "regression",
+      "name": "importance top 164, correlation below 0.95",
+      "metric": "RMSE",
+      "before": 32.860002,
+      "after": 32.916672,
+      "decision": "rejected",
+      "details": "141 features remain after train-only absolute-correlation filtering"
+    },
+    {
+      "task": "classification",
+      "name": "importance top 25, correlation below 0.95",
+      "metric": "macro_F1",
+      "before": 0.664862,
+      "after": 0.663138,
+      "decision": "rejected",
+      "details": "20 features remain after train-only absolute-correlation filtering"
+    },
+    {
+      "task": "classification",
+      "name": "importance top 50, correlation below 0.95",
+      "metric": "macro_F1",
+      "before": 0.664862,
+      "after": 0.664144,
+      "decision": "rejected",
+      "details": "43 features remain after train-only absolute-correlation filtering"
+    },
+    {
+      "task": "classification",
+      "name": "importance top 100, correlation below 0.95",
+      "metric": "macro_F1",
+      "before": 0.664862,
+      "after": 0.664103,
+      "decision": "rejected",
+      "details": "88 features remain after train-only absolute-correlation filtering"
+    },
+    {
+      "task": "classification",
+      "name": "importance top 164, correlation below 0.95",
+      "metric": "macro_F1",
+      "before": 0.664862,
+      "after": 0.668512,
+      "decision": "kept",
+      "details": "138 features remain after train-only absolute-correlation filtering"
+    },
+    {
+      "task": "regression",
+      "name": "per-city models with global fallback",
+      "metric": "RMSE",
+      "before": 32.860002,
+      "after": 39.57446,
+      "decision": "rejected"
+    },
+    {
+      "task": "regression",
+      "name": "3 train-only KMeans city clusters",
+      "metric": "RMSE",
+      "before": 32.860002,
+      "after": 31.662593,
+      "decision": "eligible if best"
+    },
+    {
+      "task": "classification",
+      "name": "per-city models with global fallback",
+      "metric": "macro_F1",
+      "before": 0.664862,
+      "after": 0.572907,
+      "decision": "rejected"
+    },
+    {
+      "task": "classification",
+      "name": "3 train-only KMeans city clusters",
+      "metric": "macro_F1",
+      "before": 0.664862,
+      "after": 0.656479,
+      "decision": "rejected"
+    },
+    {
+      "task": "regression",
+      "name": "simple average Ã‚Â· XGBoost Regressor, Random Forest, Lasso",
+      "metric": "RMSE",
+      "before": 32.860002,
+      "after": 33.435995,
+      "decision": "rejected"
+    },
+    {
+      "task": "regression",
+      "name": "time-aware OOF Ridge stack Ã‚Â· XGBoost Regressor, Random Forest, Lasso",
+      "metric": "RMSE",
+      "before": 32.860002,
+      "after": 33.187166,
+      "decision": "rejected"
+    },
+    {
+      "task": "classification",
+      "name": "simple average Ã‚Â· Random Forest Ã‚Â· balanced, XGBoost Classifier Ã‚Â· balanced, Logistic Regression Ã‚Â· unweighted",
+      "metric": "macro_F1",
+      "before": 0.664862,
+      "after": 0.686209,
+      "decision": "eligible if best"
+    },
+    {
+      "task": "classification",
+      "name": "time-aware OOF Ridge stack Ã‚Â· Random Forest Ã‚Â· balanced, XGBoost Classifier Ã‚Â· balanced, Logistic Regression Ã‚Â· unweighted",
+      "metric": "macro_F1",
+      "before": 0.664862,
+      "after": 0.668897,
+      "decision": "eligible if best"
+    },
+    {
+      "task": "regression",
+      "name": "multi-horizon t+1",
+      "metric": "RMSE",
+      "before": 32.860002,
+      "after": 32.860002,
+      "decision": "diagnostic horizon; separate target"
+    },
+    {
+      "task": "classification",
+      "name": "multi-horizon t+1",
+      "metric": "macro_F1",
+      "before": 0.664862,
+      "after": 0.664862,
+      "decision": "diagnostic horizon; separate target"
+    },
+    {
+      "task": "regression",
+      "name": "multi-horizon t+2",
+      "metric": "RMSE",
+      "before": 32.860002,
+      "after": 45.467689,
+      "decision": "diagnostic horizon; separate target"
+    },
+    {
+      "task": "classification",
+      "name": "multi-horizon t+2",
+      "metric": "macro_F1",
+      "before": 0.664862,
+      "after": 0.534449,
+      "decision": "diagnostic horizon; separate target"
+    },
+    {
+      "task": "regression",
+      "name": "multi-horizon t+3",
+      "metric": "RMSE",
+      "before": 32.860002,
+      "after": 49.996946,
+      "decision": "diagnostic horizon; separate target"
+    },
+    {
+      "task": "classification",
+      "name": "multi-horizon t+3",
+      "metric": "macro_F1",
+      "before": 0.664862,
+      "after": 0.487009,
+      "decision": "diagnostic horizon; separate target"
+    },
+    {
+      "task": "regression",
+      "name": "80% split-conformal interval for selected model",
+      "metric": "coverage",
+      "before": 0.8,
+      "after": 0.825811,
+      "decision": "calibrated on a held-out tail of training dates"
+    },
+    {
+      "task": "regression",
+      "name": "Optuna TPE, top two models, 8 trials",
+      "metric": "RMSE",
+      "before": 32.860002,
+      "after": null,
+      "decision": "not run",
+      "details": "Optuna is listed in requirements.txt, but is not installed and PyPI DNS resolution failed."
+    },
+    {
+      "task": "classification",
+      "name": "Optuna TPE, top two models, 8 trials",
+      "metric": "macro_F1",
+      "before": 0.664862,
+      "after": null,
+      "decision": "not run",
+      "details": "Optuna is listed in requirements.txt, but is not installed and PyPI DNS resolution failed."
+    },
+    {
+      "task": "regression",
+      "name": "weather features",
+      "metric": "RMSE",
+      "before": 32.860002,
+      "after": null,
+      "decision": "not run",
+      "details": "No weather file was provided under ml/data/raw/."
+    },
+    {
+      "task": "classification",
+      "name": "weather features",
+      "metric": "macro_F1",
+      "before": 0.664862,
+      "after": null,
+      "decision": "not run",
+      "details": "No weather file was provided under ml/data/raw/."
+    }
+  ],
+  "optuna": {
+    "status": "not_run",
+    "reason": "Optuna is not installed and the environment cannot reach PyPI; no randomized-search substitute was used.",
+    "fixed_trials_requested": 8
+  },
+  "weather": {
+    "status": "not_run",
+    "reason": "No weather file was provided under ml/data/raw/.",
+    "expected_columns": [
+      "Date",
+      "City",
+      "temperature",
+      "humidity",
+      "wind_speed",
+      "rainfall"
+    ]
+  },
+  "multi_horizon_validation": [
+    {
+      "task": "regression",
+      "horizon_days": 1,
+      "validation_rows": 7090,
+      "validation_metrics": {
+        "n": 7090,
+        "MAE": 21.278731916720844,
+        "RMSE": 32.86000220759363,
+        "R2": 0.8817958615684058,
+        "MAPE_percent": 17.465375300788054,
+        "mape_nonzero_n": 7090,
+        "mape_zero_actual_n": 0
+      }
+    },
+    {
+      "task": "classification",
+      "horizon_days": 1,
+      "validation_rows": 7090,
+      "validation_metrics": {
+        "n": 7090,
+        "accuracy": 0.7018335684062059,
+        "macro_F1": 0.664862079464915,
+        "weighted_F1": 0.7039984358216618,
+        "per_class": {
+          "Good": {
+            "precision": 0.594488188976378,
+            "recall": 0.6801801801801802,
+            "f1": 0.634453781512605,
+            "support": 444
+          },
+          "Satisfactory": {
+            "precision": 0.7648155050316809,
+            "recall": 0.7820121951219512,
+            "f1": 0.7733182589033352,
+            "support": 2624
+          },
+          "Moderate": {
+            "precision": 0.7676252319109462,
+            "recall": 0.6459797033567526,
+            "f1": 0.7015684612123781,
+            "support": 2562
+          },
+          "Poor": {
+            "precision": 0.5,
+            "recall": 0.6727272727272727,
+            "f1": 0.5736434108527132,
+            "support": 770
+          },
+          "Very Poor": {
+            "precision": 0.6651376146788991,
+            "recall": 0.5846774193548387,
+            "f1": 0.6223175965665236,
+            "support": 496
+          },
+          "Severe": {
+            "precision": 0.5867158671586716,
+            "recall": 0.8195876288659794,
+            "f1": 0.6838709677419355,
+            "support": 194
+          }
+        },
+        "confusion_matrix": [
+          [
+            302,
+            131,
+            10,
+            0,
+            1,
+            0
+          ],
+          [
+            193,
+            2052,
+            364,
+            13,
+            2,
+            0
+          ],
+          [
+            13,
+            492,
+            1655,
+            386,
+            13,
+            3
+          ],
+          [
+            0,
+            6,
+            117,
+            518,
+            104,
+            25
+          ],
+          [
+            0,
+            2,
+            7,
+            113,
+            290,
+            84
+          ],
+          [
+            0,
+            0,
+            3,
+            6,
+            26,
+            159
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Good",
+          "Satisfactory",
+          "Moderate",
+          "Poor",
+          "Very Poor",
+          "Severe"
+        ],
+        "accuracy_within_one_bucket": 0.9853314527503526,
+        "quadratic_weighted_kappa": 0.8655990243603026
+      }
+    },
+    {
+      "task": "regression",
+      "horizon_days": 2,
+      "validation_rows": 6993,
+      "validation_metrics": {
+        "n": 6993,
+        "MAE": 30.67736718706796,
+        "RMSE": 45.46768874634131,
+        "R2": 0.7574756422983987,
+        "MAPE_percent": 25.707619424446488,
+        "mape_nonzero_n": 6993,
+        "mape_zero_actual_n": 0
+      }
+    },
+    {
+      "task": "classification",
+      "horizon_days": 2,
+      "validation_rows": 6993,
+      "validation_metrics": {
+        "n": 6993,
+        "accuracy": 0.5948805948805949,
+        "macro_F1": 0.5344487391207609,
+        "weighted_F1": 0.597709667926231,
+        "per_class": {
+          "Good": {
+            "precision": 0.47337278106508873,
+            "recall": 0.5454545454545454,
+            "f1": 0.5068637803590285,
+            "support": 440
+          },
+          "Satisfactory": {
+            "precision": 0.6745774901114707,
+            "recall": 0.7182235834609495,
+            "f1": 0.6957166697570926,
+            "support": 2612
+          },
+          "Moderate": {
+            "precision": 0.6827622014537902,
+            "recall": 0.515484123872991,
+            "f1": 0.5874469510833147,
+            "support": 2551
+          },
+          "Poor": {
+            "precision": 0.37875939849624063,
+            "recall": 0.5302631578947369,
+            "f1": 0.4418859649122807,
+            "support": 760
+          },
+          "Very Poor": {
+            "precision": 0.4727272727272727,
+            "recall": 0.49056603773584906,
+            "f1": 0.48148148148148145,
+            "support": 477
+          },
+          "Severe": {
+            "precision": 0.41818181818181815,
+            "recall": 0.6013071895424836,
+            "f1": 0.4932975871313673,
+            "support": 153
+          }
+        },
+        "confusion_matrix": [
+          [
+            240,
+            182,
+            14,
+            2,
+            2,
+            0
+          ],
+          [
+            246,
+            1876,
+            432,
+            54,
+            4,
+            0
+          ],
+          [
+            19,
+            695,
+            1315,
+            453,
+            59,
+            10
+          ],
+          [
+            1,
+            26,
+            148,
+            403,
+            144,
+            38
+          ],
+          [
+            1,
+            2,
+            15,
+            145,
+            234,
+            80
+          ],
+          [
+            0,
+            0,
+            2,
+            7,
+            52,
+            92
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Good",
+          "Satisfactory",
+          "Moderate",
+          "Poor",
+          "Very Poor",
+          "Severe"
+        ],
+        "accuracy_within_one_bucket": 0.9633919633919634,
+        "quadratic_weighted_kappa": 0.7902726133210322
+      }
+    },
+    {
+      "task": "regression",
+      "horizon_days": 3,
+      "validation_rows": 6951,
+      "validation_metrics": {
+        "n": 6951,
+        "MAE": 34.16029948033012,
+        "RMSE": 49.99694598413654,
+        "R2": 0.7053409689762102,
+        "MAPE_percent": 29.299298560842796,
+        "mape_nonzero_n": 6951,
+        "mape_zero_actual_n": 0
+      }
+    },
+    {
+      "task": "classification",
+      "horizon_days": 3,
+      "validation_rows": 6951,
+      "validation_metrics": {
+        "n": 6951,
+        "accuracy": 0.5685512875845202,
+        "macro_F1": 0.48700853936834604,
+        "weighted_F1": 0.5697357521841244,
+        "per_class": {
+          "Good": {
+            "precision": 0.38944723618090454,
+            "recall": 0.3555045871559633,
+            "f1": 0.37170263788968827,
+            "support": 436
+          },
+          "Satisfactory": {
+            "precision": 0.6501558711465188,
+            "recall": 0.7219230769230769,
+            "f1": 0.6841625660652452,
+            "support": 2600
+          },
+          "Moderate": {
+            "precision": 0.6657652785289345,
+            "recall": 0.48388364779874216,
+            "f1": 0.5604370589574322,
+            "support": 2544
+          },
+          "Poor": {
+            "precision": 0.35795454545454547,
+            "recall": 0.5026595744680851,
+            "f1": 0.41814159292035397,
+            "support": 752
+          },
+          "Very Poor": {
+            "precision": 0.4191829484902309,
+            "recall": 0.5042735042735043,
+            "f1": 0.457807953443259,
+            "support": 468
+          },
+          "Severe": {
+            "precision": 0.3787878787878788,
+            "recall": 0.4966887417218543,
+            "f1": 0.4297994269340974,
+            "support": 151
+          }
+        },
+        "confusion_matrix": [
+          [
+            155,
+            260,
+            16,
+            5,
+            0,
+            0
+          ],
+          [
+            213,
+            1877,
+            426,
+            74,
+            9,
+            1
+          ],
+          [
+            29,
+            716,
+            1231,
+            467,
+            92,
+            9
+          ],
+          [
+            0,
+            29,
+            153,
+            378,
+            159,
+            33
+          ],
+          [
+            1,
+            4,
+            20,
+            127,
+            236,
+            80
+          ],
+          [
+            0,
+            1,
+            3,
+            5,
+            67,
+            75
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Good",
+          "Satisfactory",
+          "Moderate",
+          "Poor",
+          "Very Poor",
+          "Severe"
+        ],
+        "accuracy_within_one_bucket": 0.9523809523809523,
+        "quadratic_weighted_kappa": 0.761918999914921
+      }
+    }
+  ],
+  "conformal": {
+    "calibration_method": "chronological split conformal; 80th percentile absolute residual",
+    "calibration_train_date_start": "2018-03-15",
+    "calibration_train_date_end": "2018-12-31",
+    "calibration_rows": 4716,
+    "nominal_coverage": 0.8,
+    "interval_radius_AQI": 35.495697021484375,
+    "validation_coverage": 0.8258110014104373,
+    "validation_mean_width_AQI": 70.99139404296875
+  },
+  "validation_error_analysis": {
+    "city_errors": [
+      {
+        "City": "Ahmedabad",
+        "rows": 230,
+        "MAE": 53.79984893798828,
+        "bias": -1.6364640609077785
+      },
+      {
+        "City": "Gurugram",
+        "rows": 362,
+        "MAE": 34.00733812869583,
+        "bias": 14.258040032992705
+      },
+      {
+        "City": "Delhi",
+        "rows": 355,
+        "MAE": 29.674028960751816,
+        "bias": 8.560460286744883
+      },
+      {
+        "City": "Guwahati",
+        "rows": 316,
+        "MAE": 28.314334881456592,
+        "bias": 3.8016640264776687
+      },
+      {
+        "City": "Bhopal",
+        "rows": 105,
+        "MAE": 26.48571308680943,
+        "bias": 2.0898631867908297
+      },
+      {
+        "City": "Chandigarh",
+        "rows": 120,
+        "MAE": 25.08024682998657,
+        "bias": 3.834160391489665
+      },
+      {
+        "City": "Lucknow",
+        "rows": 365,
+        "MAE": 24.408605580787135,
+        "bias": 8.424221592733305
+      },
+      {
+        "City": "Jorapokhar",
+        "rows": 320,
+        "MAE": 24.06850982904434,
+        "bias": -2.15936678647995
+      },
+      {
+        "City": "Patna",
+        "rows": 358,
+        "MAE": 23.79241534185143,
+        "bias": 0.27753171441275315
+      },
+      {
+        "City": "Shillong",
+        "rows": 72,
+        "MAE": 23.405746195051407,
+        "bias": 21.754679414961075
+      },
+      {
+        "City": "Amritsar",
+        "rows": 365,
+        "MAE": 22.335752283383723,
+        "bias": 2.4328934760942853
+      },
+      {
+        "City": "Talcher",
+        "rows": 333,
+        "MAE": 21.891794187528593,
+        "bias": 0.42695893754472247
+      },
+      {
+        "City": "Brajrajnagar",
+        "rows": 355,
+        "MAE": 20.96745949328785,
+        "bias": -4.354742216728103
+      },
+      {
+        "City": "Kolkata",
+        "rows": 365,
+        "MAE": 19.414438002076867,
+        "bias": -1.2520550348987318
+      },
+      {
+        "City": "Chennai",
+        "rows": 365,
+        "MAE": 18.801661943409542,
+        "bias": 0.839130234391722
+      },
+      {
+        "City": "Visakhapatnam",
+        "rows": 361,
+        "MAE": 17.509856427475356,
+        "bias": 0.40252409747432805
+      },
+      {
+        "City": "Amaravati",
+        "rows": 323,
+        "MAE": 16.96777459490041,
+        "bias": 2.1737456897463963
+      },
+      {
+        "City": "Jaipur",
+        "rows": 365,
+        "MAE": 15.77952120010167,
+        "bias": -0.8856039804955051
+      },
+      {
+        "City": "Mumbai",
+        "rows": 365,
+        "MAE": 11.525398034918798,
+        "bias": 0.1001955946830854
+      },
+      {
+        "City": "Thiruvananthapuram",
+        "rows": 359,
+        "MAE": 10.675922871964223,
+        "bias": 1.8606704669410472
+      },
+      {
+        "City": "Hyderabad",
+        "rows": 365,
+        "MAE": 9.284822416958743,
+        "bias": 2.7656475119394797
+      },
+      {
+        "City": "Bengaluru",
+        "rows": 365,
+        "MAE": 8.276840084546233,
+        "bias": -0.2560372548560574
+      },
+      {
+        "City": "Coimbatore",
+        "rows": 201,
+        "MAE": 8.268915223838086,
+        "bias": 2.1558393222182546
+      }
+    ],
+    "season_errors": [
+      {
+        "season": "winter",
+        "rows": 1708,
+        "MAE": 26.11687432630838,
+        "bias": 2.257092444623103
+      },
+      {
+        "season": "post_monsoon",
+        "rows": 1321,
+        "MAE": 22.613003539461516,
+        "bias": 1.5481954599130705
+      },
+      {
+        "season": "pre_monsoon",
+        "rows": 1690,
+        "MAE": 21.48898311592418,
+        "bias": 1.1278201921451727
+      },
+      {
+        "season": "monsoon",
+        "rows": 2371,
+        "MAE": 15.386986496377123,
+        "bias": 3.3149261828566945
+      }
+    ],
+    "sudden_spike_definition": "absolute next-day AQI change >= 100 points from AQI on feature date",
+    "sudden_spike_rows": 279,
+    "sudden_spike_MAE": 82.80459386900762,
+    "other_rows": 6784,
+    "other_MAE": 18.125125662898117,
+    "implications": [
+      "Largest validation MAE is in Ahmedabad (53.80); city-specific calibration or richer local inputs may matter there.",
+      "Largest seasonal validation MAE is in winter (26.12); errors vary with seasonal conditions.",
+      "Abrupt AQI changes are harder to forecast than other days."
+    ]
+  },
+  "final_selection": {
+    "regression": "3 train-only city clusters",
+    "classification": "simple averaging ensemble"
+  },
+  "final_test_metrics": {
+    "regression": {
+      "n": 4516,
+      "MAE": 19.053280612871223,
+      "RMSE": 29.477118254437375,
+      "R2": 0.8255818240319579,
+      "MAPE_percent": 21.016859765264098,
+      "mape_nonzero_n": 4516,
+      "mape_zero_actual_n": 0,
+      "conformal_80_interval_coverage": 0.8554030115146147
+    },
+    "classification": {
+      "n": 4516,
+      "accuracy": 0.7767936226749336,
+      "macro_F1": 0.692791545149286,
+      "weighted_F1": 0.7774020060023559,
+      "per_class": {
+        "Good": {
+          "precision": 0.7733333333333333,
+          "recall": 0.7490774907749077,
+          "f1": 0.761012183692596,
+          "support": 542
+        },
+        "Satisfactory": {
+          "precision": 0.8071428571428572,
+          "recall": 0.8470764617691154,
+          "f1": 0.8266276517922458,
+          "support": 2001
+        },
+        "Moderate": {
+          "precision": 0.8133140376266281,
+          "recall": 0.7370491803278688,
+          "f1": 0.7733058135534916,
+          "support": 1525
+        },
+        "Poor": {
+          "precision": 0.5166163141993958,
+          "recall": 0.59375,
+          "f1": 0.5525040387722132,
+          "support": 288
+        },
+        "Very Poor": {
+          "precision": 0.6346153846153846,
+          "recall": 0.7279411764705882,
+          "f1": 0.678082191780822,
+          "support": 136
+        },
+        "Severe": {
+          "precision": 0.5909090909090909,
+          "recall": 0.5416666666666666,
+          "f1": 0.5652173913043478,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          406,
+          133,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          117,
+          1695,
+          187,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          270,
+          1124,
+          123,
+          5,
+          2
+        ],
+        [
+          1,
+          1,
+          65,
+          171,
+          47,
+          3
+        ],
+        [
+          0,
+          0,
+          3,
+          30,
+          99,
+          4
+        ],
+        [
+          0,
+          1,
+          0,
+          5,
+          5,
+          13
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Good",
+        "Satisfactory",
+        "Moderate",
+        "Poor",
+        "Very Poor",
+        "Severe"
+      ],
+      "accuracy_within_one_bucket": 0.9940212577502214,
+      "quadratic_weighted_kappa": 0.8590588092243275
+    }
+  },
+  "updated_comparison": "C:\\Users\\anaha\\Desktop\\AQORA\\ml\\reports\\experiments\\updated_comparison.json"
+}

@@ -1,0 +1,164 @@
+{
+  "generated_from": "C:/Users/anaha/Desktop/AQORA/ml/data/processed/clean.csv",
+  "method": "K-Means on median-imputed, standardized city pollutant, seasonality, and AQI bucket profiles",
+  "k_selection": {
+    "method": "maximum-distance elbow on inertia; silhouette also reported",
+    "selected_k": 5,
+    "silhouette_best_k": 3,
+    "silhouette_best_score": 0.20569527718159644,
+    "diagnostics": [
+      {
+        "k": 2,
+        "inertia": 876.4932044498993,
+        "silhouette": 0.17650483240218617
+      },
+      {
+        "k": 3,
+        "inertia": 710.5639447280143,
+        "silhouette": 0.20569527718159644
+      },
+      {
+        "k": 4,
+        "inertia": 567.7696945706671,
+        "silhouette": 0.16774996050278557
+      },
+      {
+        "k": 5,
+        "inertia": 476.94440790450165,
+        "silhouette": 0.16304850614899508
+      },
+      {
+        "k": 6,
+        "inertia": 424.1938120422683,
+        "silhouette": 0.10899036096441088
+      },
+      {
+        "k": 7,
+        "inertia": 372.3112682224293,
+        "silhouette": 0.12481005614581007
+      },
+      {
+        "k": 8,
+        "inertia": 338.35663332277335,
+        "silhouette": 0.13666524783904457
+      }
+    ]
+  },
+  "pca_explained_variance_ratio": [
+    0.28414640617825077,
+    0.17615361722983958
+  ],
+  "clusters": {
+    "0": "12 cities; above-average Xylene levels and NH3 levels; most days fall in the Satisfactory bucket; stronger PM10 seasonality.",
+    "1": "6 cities; above-average PM2.5 levels and PM10 levels; most days fall in the Moderate bucket; stronger PM10 seasonality.",
+    "2": "1 cities; above-average CO levels and SO2 levels; most days fall in the Poor bucket; stronger SO2 seasonality.",
+    "3": "1 cities; above-average Benzene levels and Toluene levels; most days fall in the Good bucket; stronger Benzene seasonality.",
+    "4": "6 cities; above-average NO levels and NOx levels; most days fall in the Satisfactory bucket; stronger PM10 seasonality."
+  },
+  "cities": [
+    {
+      "city": "Ahmedabad",
+      "cluster": 2
+    },
+    {
+      "city": "Aizawl",
+      "cluster": 0
+    },
+    {
+      "city": "Amaravati",
+      "cluster": 0
+    },
+    {
+      "city": "Amritsar",
+      "cluster": 0
+    },
+    {
+      "city": "Bengaluru",
+      "cluster": 0
+    },
+    {
+      "city": "Bhopal",
+      "cluster": 0
+    },
+    {
+      "city": "Brajrajnagar",
+      "cluster": 4
+    },
+    {
+      "city": "Chandigarh",
+      "cluster": 0
+    },
+    {
+      "city": "Chennai",
+      "cluster": 0
+    },
+    {
+      "city": "Coimbatore",
+      "cluster": 0
+    },
+    {
+      "city": "Delhi",
+      "cluster": 1
+    },
+    {
+      "city": "Ernakulam",
+      "cluster": 4
+    },
+    {
+      "city": "Gurugram",
+      "cluster": 1
+    },
+    {
+      "city": "Guwahati",
+      "cluster": 4
+    },
+    {
+      "city": "Hyderabad",
+      "cluster": 0
+    },
+    {
+      "city": "Jaipur",
+      "cluster": 0
+    },
+    {
+      "city": "Jorapokhar",
+      "cluster": 1
+    },
+    {
+      "city": "Kochi",
+      "cluster": 4
+    },
+    {
+      "city": "Kolkata",
+      "cluster": 4
+    },
+    {
+      "city": "Lucknow",
+      "cluster": 1
+    },
+    {
+      "city": "Mumbai",
+      "cluster": 4
+    },
+    {
+      "city": "Patna",
+      "cluster": 1
+    },
+    {
+      "city": "Shillong",
+      "cluster": 3
+    },
+    {
+      "city": "Talcher",
+      "cluster": 1
+    },
+    {
+      "city": "Thiruvananthapuram",
+      "cluster": 0
+    },
+    {
+      "city": "Visakhapatnam",
+      "cluster": 0
+    }
+  ]
+}
