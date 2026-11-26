@@ -1,0 +1,22 @@
+{
+  "name": "aqora",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "free-ports": "node scripts/free-ports.mjs",
+    "dev": "npm run free-ports && concurrently -k -n client,server,ml -c cyan,green,magenta \"npm run dev:client\" \"npm run dev:server\" \"npm run dev:ml\"",
+    "dev:client": "npm run dev --workspace client",
+    "dev:server": "npm run dev --workspace server",
+    "dev:ml": "python -m uvicorn app.main:app --reload --app-dir ml-service --host 127.0.0.1 --port 8000",
+    "lint": "eslint client/src server/src scripts/free-ports.mjs --ext .js,.jsx,.mjs",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.4.2"
+  }
+}
+

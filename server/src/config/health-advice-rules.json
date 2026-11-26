@@ -1,0 +1,80 @@
+{
+  "version": "1.0.0",
+  "disclaimer": "General guidance, not medical advice.",
+  "sources": [
+    {
+      "name": "Central Pollution Control Board (India), National Air Quality Index",
+      "url": "https://www.airquality.cpcb.gov.in/AQI/"
+    },
+    {
+      "name": "US EPA, Frequent Questions about Particle Pollution",
+      "url": "https://www.epa.gov/pmcourse/frequent-questions-about-particle-pollution"
+    },
+    {
+      "name": "US EPA, Indoor Particulate Matter",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/indoor-particulate-matter"
+    }
+  ],
+  "thresholds": [
+    {
+      "bucket": "Good",
+      "min_aqi": 0,
+      "max_aqi": 50,
+      "outdoor_exercise": "Usual outdoor activity is reasonable; choose routes away from heavy traffic when practical.",
+      "windows": "Ventilate when outdoor air and weather conditions are comfortable.",
+      "mask_use": "This AQI category does not call for additional mask guidance.",
+      "sensitive_groups": "No additional AQI precautions are suggested for this category; follow your usual routine.",
+      "indoor_air_tips": "Avoid indoor smoke and keep cooking or other particle-producing sources well ventilated."
+    },
+    {
+      "bucket": "Satisfactory",
+      "min_aqi": 51,
+      "max_aqi": 100,
+      "outdoor_exercise": "Most people can continue usual activity; sensitive people may prefer shorter or less strenuous outdoor exercise.",
+      "windows": "Ventilate when outdoor air is better and weather permits; close windows during periods of elevated outdoor pollution.",
+      "mask_use": "A mask is not routinely suggested by this general category-level guide; follow local advisories if issued.",
+      "sensitive_groups": "People who are sensitive to air pollution may notice discomfort; consider reducing prolonged or strenuous time outdoors.",
+      "indoor_air_tips": "Avoid indoor smoke; use a particle air cleaner or HVAC filter if available and suitable for the room."
+    },
+    {
+      "bucket": "Moderate",
+      "min_aqi": 101,
+      "max_aqi": 200,
+      "outdoor_exercise": "Reduce prolonged or strenuous outdoor exercise; consider a shorter, lighter, or indoor activity.",
+      "windows": "Keep windows closed while outdoor pollution is elevated; ventilate when outdoor air improves, if weather permits.",
+      "mask_use": "If outdoor exposure is unavoidable, a well-fitting particulate respirator may reduce particle exposure; check local guidance.",
+      "sensitive_groups": "People with heart or lung conditions, children, and older adults may prefer to reduce outdoor exertion and time outside.",
+      "indoor_air_tips": "Avoid indoor smoke and other particle sources; use an appropriately sized particle air cleaner or HVAC filter if available."
+    },
+    {
+      "bucket": "Poor",
+      "min_aqi": 201,
+      "max_aqi": 300,
+      "outdoor_exercise": "Avoid prolonged or strenuous outdoor exercise; move activity indoors or shorten and lighten it.",
+      "windows": "Keep windows closed while outdoor pollution remains high; ventilate when air quality improves, if weather permits.",
+      "mask_use": "If you must spend time outdoors, consider a well-fitting particulate respirator such as N95/FFP2; a cloth face covering is not a substitute.",
+      "sensitive_groups": "People with heart or lung conditions, children, and older adults should consider limiting outdoor time and exertion.",
+      "indoor_air_tips": "Reduce indoor smoke and particle sources; use a suitable particle air cleaner or filtered HVAC if available."
+    },
+    {
+      "bucket": "Very Poor",
+      "min_aqi": 301,
+      "max_aqi": 400,
+      "outdoor_exercise": "Avoid outdoor exercise and strenuous activity; choose an indoor alternative and keep outdoor time brief when possible.",
+      "windows": "Keep windows and doors closed while outdoor pollution is very high; ventilate when levels improve, if weather permits.",
+      "mask_use": "If going outdoors cannot be avoided, consider a well-fitting particulate respirator such as N95/FFP2; follow local advisories.",
+      "sensitive_groups": "People with heart or lung conditions, children, and older adults should minimize outdoor exposure and exertion.",
+      "indoor_air_tips": "Use a cleaner-air room and an appropriately sized particle air cleaner or filtered HVAC if available; avoid indoor smoke."
+    },
+    {
+      "bucket": "Severe",
+      "min_aqi": 401,
+      "max_aqi": 500,
+      "outdoor_exercise": "Avoid outdoor exertion; keep necessary outdoor trips brief and choose an indoor alternative for activity.",
+      "windows": "Keep windows and doors closed while outdoor pollution is severe; ventilate when levels improve, if weather permits.",
+      "mask_use": "If you must go outdoors, consider a well-fitting particulate respirator such as N95/FFP2 and follow local advisories.",
+      "sensitive_groups": "Everyone may reduce exposure; people with heart or lung conditions, children, and older adults should take extra care to limit outdoor time.",
+      "indoor_air_tips": "Spend time in a cleaner-air room if possible, use suitable particle filtration if available, and avoid indoor smoke or particle sources."
+    }
+  ]
+}
